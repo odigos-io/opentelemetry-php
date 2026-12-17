@@ -34,7 +34,7 @@ class HTMLPurifier_ConfigSchema_InterchangeBuilder
     public function buildDir($interchange, $dir = null)
     {
         if (!$dir) {
-            $dir = \HTMLPURIFIER_PREFIX . '/HTMLPurifier/ConfigSchema/schema';
+            $dir = \Odigos\HTMLPURIFIER_PREFIX . '/HTMLPurifier/ConfigSchema/schema';
         }
         if (\file_exists($dir . '/info.ini')) {
             $info = \parse_ini_file($dir . '/info.ini');

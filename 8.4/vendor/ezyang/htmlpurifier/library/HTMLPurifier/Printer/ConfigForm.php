@@ -67,14 +67,14 @@ class HTMLPurifier_Printer_ConfigForm extends HTMLPurifier_Printer
      */
     public static function getCSS()
     {
-        return \file_get_contents(\HTMLPURIFIER_PREFIX . '/HTMLPurifier/Printer/ConfigForm.css');
+        return \file_get_contents(\Odigos\HTMLPURIFIER_PREFIX . '/HTMLPurifier/Printer/ConfigForm.css');
     }
     /**
      * Retrieves JavaScript, in case it is not accessible by webserver
      */
     public static function getJavaScript()
     {
-        return \file_get_contents(\HTMLPURIFIER_PREFIX . '/HTMLPurifier/Printer/ConfigForm.js');
+        return \file_get_contents(\Odigos\HTMLPURIFIER_PREFIX . '/HTMLPurifier/Printer/ConfigForm.js');
     }
     /**
      * Returns HTML output for a configuration form

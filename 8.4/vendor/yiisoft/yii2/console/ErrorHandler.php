@@ -38,9 +38,9 @@ class ErrorHandler extends \Odigos\yii\base\ErrorHandler
             } elseif (count($alternatives) > 1) {
                 $message .= "\n\nDid you mean one of these?\n    - " . implode("\n    - ", $alternatives);
             }
-        } elseif ($exception instanceof UserException && ($exception instanceof Exception || !YII_DEBUG)) {
+        } elseif ($exception instanceof UserException && ($exception instanceof Exception || !\Odigos\YII_DEBUG)) {
             $message = $this->formatMessage($exception->getName() . ': ') . $exception->getMessage();
-        } elseif (YII_DEBUG) {
+        } elseif (\Odigos\YII_DEBUG) {
             if ($exception instanceof Exception) {
                 $message = $this->formatMessage("Exception ({$exception->getName()})");
             } elseif ($exception instanceof ErrorException) {
@@ -63,7 +63,7 @@ class ErrorHandler extends \Odigos\yii\base\ErrorHandler
         } else {
             echo $message . "\n";
         }
-        if (YII_DEBUG && $previous !== null) {
+        if (\Odigos\YII_DEBUG && $previous !== null) {
             $causedBy = $this->formatMessage('Caused by: ', [Console::BOLD]);
             if (\PHP_SAPI === 'cli') {
                 Console::stderr($causedBy);

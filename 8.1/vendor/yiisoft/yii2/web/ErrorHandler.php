@@ -97,7 +97,7 @@ class ErrorHandler extends \Odigos\yii\base\ErrorHandler
             $response = new Response();
         }
         $response->setStatusCodeByException($exception);
-        $useErrorView = $response->format === Response::FORMAT_HTML && (!YII_DEBUG || $exception instanceof UserException);
+        $useErrorView = $response->format === Response::FORMAT_HTML && (!\Odigos\YII_DEBUG || $exception instanceof UserException);
         if ($useErrorView && $this->errorAction !== null) {
             /** @var View $view */
             $view = Yii::$app->view;
@@ -115,7 +115,7 @@ class ErrorHandler extends \Odigos\yii\base\ErrorHandler
             } else {
                 // if there is an error during error rendering it's useful to
                 // display PHP error in debug mode instead of a blank screen
-                if (YII_DEBUG) {
+                if (\Odigos\YII_DEBUG) {
                     ini_set('display_errors', 1);
                 }
                 $file = $useErrorView ? $this->errorView : $this->exceptionView;
@@ -135,14 +135,14 @@ class ErrorHandler extends \Odigos\yii\base\ErrorHandler
      */
     protected function convertExceptionToArray($exception)
     {
-        if (!YII_DEBUG && !$exception instanceof UserException && !$exception instanceof HttpException) {
+        if (!\Odigos\YII_DEBUG && !$exception instanceof UserException && !$exception instanceof HttpException) {
             $exception = new HttpException(500, Yii::t('yii', 'An internal server error occurred.'));
         }
         $array = ['name' => $exception instanceof Exception || $exception instanceof ErrorException ? $exception->getName() : 'Exception', 'message' => $exception->getMessage(), 'code' => $exception->getCode()];
         if ($exception instanceof HttpException) {
             $array['status'] = $exception->statusCode;
         }
-        if (YII_DEBUG) {
+        if (\Odigos\YII_DEBUG) {
             $array['type'] = get_class($exception);
             if (!$exception instanceof UserException) {
                 $array['file'] = $exception->getFile();
@@ -332,7 +332,7 @@ class ErrorHandler extends \Odigos\yii\base\ErrorHandler
      */
     public function isCoreFile($file)
     {
-        return $file === null || strpos(realpath($file), YII2_PATH . \DIRECTORY_SEPARATOR) === 0;
+        return $file === null || strpos(realpath($file), \Odigos\YII2_PATH . \DIRECTORY_SEPARATOR) === 0;
     }
     /**
      * Creates HTML containing link to the page with the information on given HTTP status code.
@@ -439,6 +439,6 @@ class ErrorHandler extends \Odigos\yii\base\ErrorHandler
      */
     protected function shouldRenderSimpleHtml()
     {
-        return YII_ENV_TEST || Yii::$app->request->getIsAjax();
+        return \Odigos\YII_ENV_TEST || Yii::$app->request->getIsAjax();
     }
 }

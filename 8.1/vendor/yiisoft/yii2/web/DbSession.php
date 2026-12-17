@@ -144,7 +144,7 @@ class DbSession extends MultiFieldSession
         if ($this->getIsActive()) {
             // prepare writeCallback fields before session closes
             $this->fields = $this->composeFields();
-            YII_DEBUG ? session_write_close() : @session_write_close();
+            \Odigos\YII_DEBUG ? session_write_close() : @session_write_close();
         }
     }
     /**

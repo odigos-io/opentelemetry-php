@@ -3,8 +3,8 @@
 namespace Odigos;
 
 // constants are slow, so we use as few as possible
-if (!\defined('HTMLPURIFIER_PREFIX')) {
-    \define('HTMLPURIFIER_PREFIX', \realpath(\dirname(__FILE__) . '/..'));
+if (!\defined('Odigos\\HTMLPURIFIER_PREFIX')) {
+    \define('Odigos\\HTMLPURIFIER_PREFIX', \realpath(\dirname(__FILE__) . '/..'));
 }
 // accommodations for versions earlier than 5.0.2
 // borrowed from PHP_Compat, LGPL licensed, by Aidan Lister <aidan@php.net>
@@ -45,7 +45,7 @@ class HTMLPurifier_Bootstrap
         // Zend extensions such as Zend debugger and APC, this invariant
         // may be broken.  Since we have efficient alternatives, pay
         // the cost here and avoid the bug.
-        require_once \HTMLPURIFIER_PREFIX . '/' . $file;
+        require_once \Odigos\HTMLPURIFIER_PREFIX . '/' . $file;
         return \true;
     }
     /**
@@ -65,7 +65,7 @@ class HTMLPurifier_Bootstrap
         } else {
             $file = \str_replace('_', '/', $class) . '.php';
         }
-        if (!\file_exists(\HTMLPURIFIER_PREFIX . '/' . $file)) {
+        if (!\file_exists(\Odigos\HTMLPURIFIER_PREFIX . '/' . $file)) {
             return \false;
         }
         return $file;

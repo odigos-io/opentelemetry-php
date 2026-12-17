@@ -315,7 +315,7 @@ abstract class Application extends Module
      */
     protected function registerErrorHandler(&$config)
     {
-        if (YII_ENABLE_ERROR_HANDLER) {
+        if (\Odigos\YII_ENABLE_ERROR_HANDLER) {
             if (!isset($config['components']['errorHandler']['class'])) {
                 echo "Error: no errorHandler component is configured.\n";
                 exit(1);
@@ -592,7 +592,7 @@ abstract class Application extends Module
             $response = $response ?: $this->getResponse();
             $response->send();
         }
-        if (YII_ENV_TEST) {
+        if (\Odigos\YII_ENV_TEST) {
             throw new ExitException($status);
         }
         exit($status);

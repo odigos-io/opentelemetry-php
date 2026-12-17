@@ -107,7 +107,7 @@ foreach ($exceptions as $level => $exc) {
         }
         $frameId = "{$level}-{$i}";
         $activeFrame = $i == 0;
-        $vendorFrame = isset($stack['file']) && \str_starts_with($stack['file'], \ROOT . \DS . 'vendor') ? 'vendor-frame' : '';
+        $vendorFrame = isset($stack['file']) && \str_starts_with($stack['file'], \ROOT . \Odigos\DS . 'vendor') ? 'vendor-frame' : '';
         ?>
         <li id="stack-frame-<?php 
         echo $frameId;

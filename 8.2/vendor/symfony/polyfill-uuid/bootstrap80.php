@@ -11,49 +11,49 @@ namespace Odigos;
  * file that was distributed with this source code.
  */
 use Odigos\Symfony\Polyfill\Uuid as p;
-if (!\defined('UUID_VARIANT_NCS')) {
-    \define('UUID_VARIANT_NCS', 0);
+if (!\defined('Odigos\\UUID_VARIANT_NCS')) {
+    \define('Odigos\\UUID_VARIANT_NCS', 0);
 }
-if (!\defined('UUID_VARIANT_DCE')) {
-    \define('UUID_VARIANT_DCE', 1);
+if (!\defined('Odigos\\UUID_VARIANT_DCE')) {
+    \define('Odigos\\UUID_VARIANT_DCE', 1);
 }
-if (!\defined('UUID_VARIANT_MICROSOFT')) {
-    \define('UUID_VARIANT_MICROSOFT', 2);
+if (!\defined('Odigos\\UUID_VARIANT_MICROSOFT')) {
+    \define('Odigos\\UUID_VARIANT_MICROSOFT', 2);
 }
-if (!\defined('UUID_VARIANT_OTHER')) {
-    \define('UUID_VARIANT_OTHER', 3);
+if (!\defined('Odigos\\UUID_VARIANT_OTHER')) {
+    \define('Odigos\\UUID_VARIANT_OTHER', 3);
 }
-if (!\defined('UUID_TYPE_DEFAULT')) {
-    \define('UUID_TYPE_DEFAULT', 0);
+if (!\defined('Odigos\\UUID_TYPE_DEFAULT')) {
+    \define('Odigos\\UUID_TYPE_DEFAULT', 0);
 }
-if (!\defined('UUID_TYPE_TIME')) {
-    \define('UUID_TYPE_TIME', 1);
+if (!\defined('Odigos\\UUID_TYPE_TIME')) {
+    \define('Odigos\\UUID_TYPE_TIME', 1);
 }
-if (!\defined('UUID_TYPE_MD5')) {
-    \define('UUID_TYPE_MD5', 3);
+if (!\defined('Odigos\\UUID_TYPE_MD5')) {
+    \define('Odigos\\UUID_TYPE_MD5', 3);
 }
-if (!\defined('UUID_TYPE_DCE')) {
-    \define('UUID_TYPE_DCE', 4);
+if (!\defined('Odigos\\UUID_TYPE_DCE')) {
+    \define('Odigos\\UUID_TYPE_DCE', 4);
     // Deprecated alias
 }
-if (!\defined('UUID_TYPE_NAME')) {
-    \define('UUID_TYPE_NAME', 1);
+if (!\defined('Odigos\\UUID_TYPE_NAME')) {
+    \define('Odigos\\UUID_TYPE_NAME', 1);
     // Deprecated alias
 }
-if (!\defined('UUID_TYPE_RANDOM')) {
-    \define('UUID_TYPE_RANDOM', 4);
+if (!\defined('Odigos\\UUID_TYPE_RANDOM')) {
+    \define('Odigos\\UUID_TYPE_RANDOM', 4);
 }
-if (!\defined('UUID_TYPE_SHA1')) {
-    \define('UUID_TYPE_SHA1', 5);
+if (!\defined('Odigos\\UUID_TYPE_SHA1')) {
+    \define('Odigos\\UUID_TYPE_SHA1', 5);
 }
-if (!\defined('UUID_TYPE_NULL')) {
-    \define('UUID_TYPE_NULL', -1);
+if (!\defined('Odigos\\UUID_TYPE_NULL')) {
+    \define('Odigos\\UUID_TYPE_NULL', -1);
 }
-if (!\defined('UUID_TYPE_INVALID')) {
-    \define('UUID_TYPE_INVALID', -42);
+if (!\defined('Odigos\\UUID_TYPE_INVALID')) {
+    \define('Odigos\\UUID_TYPE_INVALID', -42);
 }
 if (!\function_exists('uuid_create') && !\function_exists('Odigos\uuid_create')) {
-    function uuid_create(?int $uuid_type = \UUID_TYPE_DEFAULT): string
+    function uuid_create(?int $uuid_type = \Odigos\UUID_TYPE_DEFAULT): string
     {
         return p\Uuid::uuid_create((int) $uuid_type);
     }

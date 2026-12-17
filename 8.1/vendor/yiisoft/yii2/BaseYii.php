@@ -16,36 +16,36 @@ use Odigos\yii\web\IdentityInterface;
 /**
  * Gets the application start timestamp.
  */
-defined('YII_BEGIN_TIME') or define('YII_BEGIN_TIME', microtime(\true));
+defined('Odigos\\YII_BEGIN_TIME') or define('Odigos\\YII_BEGIN_TIME', microtime(\true));
 /**
  * This constant defines the framework installation directory.
  */
-defined('YII2_PATH') or define('YII2_PATH', __DIR__);
+defined('Odigos\\YII2_PATH') or define('Odigos\\YII2_PATH', __DIR__);
 /**
  * This constant defines whether the application should be in debug mode or not. Defaults to false.
  */
-defined('YII_DEBUG') or define('YII_DEBUG', \false);
+defined('Odigos\\YII_DEBUG') or define('Odigos\\YII_DEBUG', \false);
 /**
  * This constant defines in which environment the application is running. Defaults to 'prod', meaning production environment.
  * You may define this constant in the bootstrap script. The value could be 'prod' (production), 'dev' (development), 'test', 'staging', etc.
  */
-defined('YII_ENV') or define('YII_ENV', 'prod');
+defined('Odigos\\YII_ENV') or define('Odigos\\YII_ENV', 'prod');
 /**
  * Whether the application is running in the production environment.
  */
-defined('YII_ENV_PROD') or define('YII_ENV_PROD', YII_ENV === 'prod');
+defined('Odigos\\YII_ENV_PROD') or define('Odigos\\YII_ENV_PROD', \Odigos\YII_ENV === 'prod');
 /**
  * Whether the application is running in the development environment.
  */
-defined('YII_ENV_DEV') or define('YII_ENV_DEV', YII_ENV === 'dev');
+defined('Odigos\\YII_ENV_DEV') or define('Odigos\\YII_ENV_DEV', \Odigos\YII_ENV === 'dev');
 /**
  * Whether the application is running in the testing environment.
  */
-defined('YII_ENV_TEST') or define('YII_ENV_TEST', YII_ENV === 'test');
+defined('Odigos\\YII_ENV_TEST') or define('Odigos\\YII_ENV_TEST', \Odigos\YII_ENV === 'test');
 /**
  * This constant defines whether error handling should be enabled. Defaults to true.
  */
-defined('YII_ENABLE_ERROR_HANDLER') or define('YII_ENABLE_ERROR_HANDLER', \true);
+defined('Odigos\\YII_ENABLE_ERROR_HANDLER') or define('Odigos\\YII_ENABLE_ERROR_HANDLER', \true);
 /**
  * BaseYii is the core helper class for the Yii framework.
  *
@@ -273,7 +273,7 @@ class BaseYii
             return;
         }
         include $classFile;
-        if (YII_DEBUG && !class_exists($className, \false) && !interface_exists($className, \false) && !trait_exists($className, \false)) {
+        if (\Odigos\YII_DEBUG && !class_exists($className, \false) && !interface_exists($className, \false) && !trait_exists($className, \false)) {
             throw new UnknownClassException("Unable to find '{$className}' in file: {$classFile}. Namespace missing?");
         }
     }
@@ -375,7 +375,7 @@ class BaseYii
      */
     public static function debug($message, $category = 'application')
     {
-        if (YII_DEBUG) {
+        if (\Odigos\YII_DEBUG) {
             static::getLogger()->log($message, Logger::LEVEL_TRACE, $category);
         }
     }

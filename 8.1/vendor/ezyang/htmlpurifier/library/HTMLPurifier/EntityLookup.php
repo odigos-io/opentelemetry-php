@@ -22,7 +22,7 @@ class HTMLPurifier_EntityLookup
     public function setup($file = \false)
     {
         if (!$file) {
-            $file = \HTMLPURIFIER_PREFIX . '/HTMLPurifier/EntityLookup/entities.ser';
+            $file = \Odigos\HTMLPURIFIER_PREFIX . '/HTMLPurifier/EntityLookup/entities.ser';
         }
         $this->table = \unserialize(\file_get_contents($file));
     }

@@ -612,7 +612,7 @@ class Module extends ServiceLocator
         if (is_subclass_of($className, 'Odigos\yii\base\Controller')) {
             $controller = Yii::createObject($className, [$id, $this]);
             return get_class($controller) === $className ? $controller : null;
-        } elseif (YII_DEBUG) {
+        } elseif (\Odigos\YII_DEBUG) {
             throw new InvalidConfigException('Controller class must extend from \yii\base\Controller.');
         }
         return null;

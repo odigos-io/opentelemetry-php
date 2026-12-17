@@ -2,3 +2,5 @@ tmp
 .cursor
 .vscode
 .DS_Store
+tests/no-intl/vendor
+tests/no-intl/composer.lock

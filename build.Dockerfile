@@ -43,10 +43,12 @@ RUN apt-get update -qq \
         --optimize-autoloader --no-dev --no-plugins --ignore-platform-reqs \
     && rm composer.phar
 
-RUN curl -sSL https://github.com/humbug/php-scoper/releases/latest/download/php-scoper.phar \
+# Pinned: a new PHP-Scoper release reformats every scoped file, so "latest" makes the committed vendor trees unreproducible.
+ARG PHP_SCOPER_VERSION=0.18.20
+RUN curl -fsSL https://github.com/humbug/php-scoper/releases/download/${PHP_SCOPER_VERSION}/php-scoper.phar \
     -o /usr/local/bin/php-scoper.phar
 
-COPY _helpers/scoper.inc.php _helpers/scoper-hook-patcher.php _helpers/build-classmap.php /tmp/
+COPY _helpers/scoper.inc.php _helpers/scoper-hook-patcher.php _helpers/scoper-global-constants-patcher.php _helpers/build-classmap.php /tmp/
 
 RUN php -d memory_limit=1G /usr/local/bin/php-scoper.phar add-prefix \
         --config=/tmp/scoper.inc.php \

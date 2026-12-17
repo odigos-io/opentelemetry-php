@@ -51,7 +51,7 @@ abstract class CompositeUrlRule extends BaseObject implements UrlRuleInterface
         foreach ($this->rules as $rule) {
             /** @var UrlRule $rule */
             $result = $rule->parseRequest($manager, $request);
-            if (YII_DEBUG) {
+            if (\Odigos\YII_DEBUG) {
                 Yii::debug(['rule' => method_exists($rule, '__toString') ? $rule->__toString() : get_class($rule), 'match' => $result !== \false, 'parent' => self::className()], __METHOD__);
             }
             if ($result !== \false) {

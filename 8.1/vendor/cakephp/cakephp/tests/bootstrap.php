@@ -31,25 +31,25 @@ if (\is_file('vendor/autoload.php')) {
 } else {
     require_once \dirname(__DIR__) . '/vendor/autoload.php';
 }
-if (!\defined('DS')) {
-    \define('DS', \DIRECTORY_SEPARATOR);
+if (!\defined('Odigos\\DS')) {
+    \define('Odigos\\DS', \DIRECTORY_SEPARATOR);
 }
 \define('ROOT', \dirname(__DIR__));
 \define('APP_DIR', 'TestApp');
-\define('TMP', \sys_get_temp_dir() . \DS);
-\define('LOGS', \TMP . 'logs' . \DS);
-\define('CACHE', \TMP . 'cache' . \DS);
-\define('SESSIONS', \TMP . 'sessions' . \DS);
+\define('TMP', \sys_get_temp_dir() . \Odigos\DS);
+\define('LOGS', \TMP . 'logs' . \Odigos\DS);
+\define('CACHE', \TMP . 'cache' . \Odigos\DS);
+\define('SESSIONS', \TMP . 'sessions' . \Odigos\DS);
 \define('CAKE_CORE_INCLUDE_PATH', \ROOT);
-\define('CORE_PATH', \CAKE_CORE_INCLUDE_PATH . \DS);
-\define('CAKE', \CORE_PATH . 'src' . \DS);
-\define('CORE_TESTS', \CORE_PATH . 'tests' . \DS);
+\define('CORE_PATH', \CAKE_CORE_INCLUDE_PATH . \Odigos\DS);
+\define('CAKE', \CORE_PATH . 'src' . \Odigos\DS);
+\define('CORE_TESTS', \CORE_PATH . 'tests' . \Odigos\DS);
 \define('CORE_TEST_CASES', \CORE_TESTS . 'TestCase');
-\define('TEST_APP', \CORE_TESTS . 'test_app' . \DS);
+\define('TEST_APP', \CORE_TESTS . 'test_app' . \Odigos\DS);
 // Point app constants to the test app.
-\define('APP', \TEST_APP . 'TestApp' . \DS);
-\define('WWW_ROOT', \TEST_APP . 'webroot' . \DS);
-\define('CONFIG', \TEST_APP . 'config' . \DS);
+\define('APP', \TEST_APP . 'TestApp' . \Odigos\DS);
+\define('WWW_ROOT', \TEST_APP . 'webroot' . \Odigos\DS);
+\define('CONFIG', \TEST_APP . 'config' . \Odigos\DS);
 // phpcs:disable
 @\mkdir(\LOGS);
 @\mkdir(\SESSIONS);
@@ -62,7 +62,7 @@ require_once \CORE_PATH . 'config/bootstrap.php';
 \date_default_timezone_set('UTC');
 \mb_internal_encoding('UTF-8');
 Configure::write('debug', \true);
-Configure::write('App', ['namespace' => 'App', 'encoding' => 'UTF-8', 'base' => \false, 'baseUrl' => \false, 'dir' => \APP_DIR, 'webroot' => 'webroot', 'wwwRoot' => \WWW_ROOT, 'fullBaseUrl' => 'http://localhost', 'imageBaseUrl' => 'img/', 'jsBaseUrl' => 'js/', 'cssBaseUrl' => 'css/', 'paths' => ['plugins' => [\TEST_APP . 'Plugin' . \DS], 'templates' => [\TEST_APP . 'templates' . \DS], 'locales' => [\TEST_APP . 'resources' . \DS . 'locales' . \DS]]]);
+Configure::write('App', ['namespace' => 'App', 'encoding' => 'UTF-8', 'base' => \false, 'baseUrl' => \false, 'dir' => \APP_DIR, 'webroot' => 'webroot', 'wwwRoot' => \WWW_ROOT, 'fullBaseUrl' => 'http://localhost', 'imageBaseUrl' => 'img/', 'jsBaseUrl' => 'js/', 'cssBaseUrl' => 'css/', 'paths' => ['plugins' => [\TEST_APP . 'Plugin' . \Odigos\DS], 'templates' => [\TEST_APP . 'templates' . \Odigos\DS], 'locales' => [\TEST_APP . 'resources' . \Odigos\DS . 'locales' . \Odigos\DS]]]);
 Cache::setConfig(['_cake_translations_' => ['engine' => 'File', 'prefix' => 'cake_core_', 'serialize' => \true], '_cake_model_' => ['engine' => 'File', 'prefix' => 'cake_model_', 'serialize' => \true]]);
 // Ensure default test connection is defined
 if (!\getenv('DB_URL')) {

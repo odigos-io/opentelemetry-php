@@ -1,0 +1,9 @@
+{
+    "name": "odigos/php-agent-no-intl-check",
+    "description": "Application side of the no-intl agent check: makes an outgoing Symfony HttpClient request.",
+    "type": "project",
+    "license": "Apache-2.0",
+    "require": {
+        "symfony/http-client": "^6.4 || ^7.0 || ^8.0"
+    }
+}
