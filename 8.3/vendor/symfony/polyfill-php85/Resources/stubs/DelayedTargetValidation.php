@@ -17,5 +17,4 @@ if (\PHP_VERSION_ID < 80500) {
     {
     }
     // @author Daniel Scherzer <daniel.e.scherzer@gmail.com>
-    \class_alias('Odigos\DelayedTargetValidation', 'DelayedTargetValidation', \false);
 }

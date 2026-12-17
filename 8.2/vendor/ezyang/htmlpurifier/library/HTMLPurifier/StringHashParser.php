@@ -155,5 +155,4 @@ class HTMLPurifier_StringHashParser
  * You can use ---- to forcibly terminate parsing of a single string-hash;
  * this marker is used in multi string-hashes to delimit boundaries.
  */
-\class_alias('Odigos\HTMLPurifier_StringHashParser', 'HTMLPurifier_StringHashParser', \false);
 // vim: et sw=4 sts=4

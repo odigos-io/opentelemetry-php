@@ -91,5 +91,4 @@ class HTMLPurifier_ChildDef_Custom extends HTMLPurifier_ChildDef
  * @warning Currently this class is an all or nothing proposition, that is,
  *          it will only give a bool return value.
  */
-\class_alias('Odigos\HTMLPurifier_ChildDef_Custom', 'HTMLPurifier_ChildDef_Custom', \false);
 // vim: et sw=4 sts=4

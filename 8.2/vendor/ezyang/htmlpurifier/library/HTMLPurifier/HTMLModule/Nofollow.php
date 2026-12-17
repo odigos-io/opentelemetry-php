@@ -25,5 +25,4 @@ class HTMLPurifier_HTMLModule_Nofollow extends HTMLPurifier_HTMLModule
  * Module adds the nofollow attribute transformation to a tags.  It
  * is enabled by HTML.Nofollow
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Nofollow', 'HTMLPurifier_HTMLModule_Nofollow', \false);
 // vim: et sw=4 sts=4

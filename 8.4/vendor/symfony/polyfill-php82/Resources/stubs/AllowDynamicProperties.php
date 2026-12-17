@@ -18,5 +18,4 @@ if (\PHP_VERSION_ID < 80200) {
         {
         }
     }
-    \class_alias('Odigos\AllowDynamicProperties', 'AllowDynamicProperties', \false);
 }

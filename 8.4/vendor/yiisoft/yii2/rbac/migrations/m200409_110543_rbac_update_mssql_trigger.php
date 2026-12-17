@@ -85,4 +85,3 @@ class m200409_110543_rbac_update_mssql_trigger extends Migration
  * @author Aurelien Chretien <chretien.aurelien@gmail.com>
  * @since 2.0.35
  */
-\class_alias('Odigos\m200409_110543_rbac_update_mssql_trigger', 'm200409_110543_rbac_update_mssql_trigger', \false);

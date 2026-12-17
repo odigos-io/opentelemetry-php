@@ -113,5 +113,4 @@ class HTMLPurifier_PropertyList
 /**
  * Generic property list implementation
  */
-\class_alias('Odigos\HTMLPurifier_PropertyList', 'HTMLPurifier_PropertyList', \false);
 // vim: et sw=4 sts=4

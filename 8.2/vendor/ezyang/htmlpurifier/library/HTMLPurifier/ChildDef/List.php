@@ -94,5 +94,4 @@ class HTMLPurifier_ChildDef_List extends HTMLPurifier_ChildDef
  * see other disallowed elements, because the autoclose behavior
  * in MakeWellFormed handles it.
  */
-\class_alias('Odigos\HTMLPurifier_ChildDef_List', 'HTMLPurifier_ChildDef_List', \false);
 // vim: et sw=4 sts=4

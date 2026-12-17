@@ -20,5 +20,4 @@ if (\PHP_VERSION_ID < 80500) {
             $this->message = $message;
         }
     }
-    \class_alias('Odigos\NoDiscard', 'NoDiscard', \false);
 }

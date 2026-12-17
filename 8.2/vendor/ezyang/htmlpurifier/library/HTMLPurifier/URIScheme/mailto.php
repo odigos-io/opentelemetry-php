@@ -41,5 +41,4 @@ class HTMLPurifier_URIScheme_mailto extends HTMLPurifier_URIScheme
  * @todo Validate the email address
  * @todo Filter allowed query parameters
  */
-\class_alias('Odigos\HTMLPurifier_URIScheme_mailto', 'HTMLPurifier_URIScheme_mailto', \false);
 // vim: et sw=4 sts=4

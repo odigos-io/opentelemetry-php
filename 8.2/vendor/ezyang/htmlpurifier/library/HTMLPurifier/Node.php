@@ -51,5 +51,4 @@ abstract class HTMLPurifier_Node
  * whereas we want a maximally flexible representation, and (3) its
  * interface is a bit cumbersome.
  */
-\class_alias('Odigos\HTMLPurifier_Node', 'HTMLPurifier_Node', \false);
 // vim: et sw=4 sts=4

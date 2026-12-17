@@ -205,5 +205,4 @@ class HTMLPurifier_EntityParser
 /**
  * Handles referencing and dereferencing character entities
  */
-\class_alias('Odigos\HTMLPurifier_EntityParser', 'HTMLPurifier_EntityParser', \false);
 // vim: et sw=4 sts=4

@@ -48,7 +48,6 @@ class HTMLPurifier_Lexer_PH5P extends HTMLPurifier_Lexer_DOMLex
  *    error conditions with the original version of PH5P. Pending changes,
  *    this lexer will punt to DirectLex if DOM throws an exception.
  */
-\class_alias('Odigos\HTMLPurifier_Lexer_PH5P', 'HTMLPurifier_Lexer_PH5P', \false);
 /*
 Copyright 2007 Jeroen van der Meer <http://jero.net/>
 Permission is hereby granted, free of charge, to any person obtaining a
@@ -932,7 +931,6 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
 TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 */
-\class_alias('Odigos\HTML5', 'HTML5', \false);
 class HTML5TreeConstructer
 {
     public $stack = array();
@@ -3185,4 +3183,3 @@ class HTML5TreeConstructer
         return $this->dom;
     }
 }
-\class_alias('Odigos\HTML5TreeConstructer', 'HTML5TreeConstructer', \false);

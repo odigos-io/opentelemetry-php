@@ -78,5 +78,4 @@ class HTMLPurifier_HTMLModule_Forms extends HTMLPurifier_HTMLModule
 /**
  * XHTML 1.1 Forms module, defines all form-related elements found in HTML 4.
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Forms', 'HTMLPurifier_HTMLModule_Forms', \false);
 // vim: et sw=4 sts=4

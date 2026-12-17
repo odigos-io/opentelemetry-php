@@ -28,7 +28,6 @@ if (\PHP_VERSION_ID < 80100) {
             $this->since = $since;
         }
     }
-    \class_alias('Odigos\Deprecated', 'Deprecated', \false);
 } elseif (\PHP_VERSION_ID < 80400) {
     require \dirname(__DIR__) . '/Deprecated.php';
 }

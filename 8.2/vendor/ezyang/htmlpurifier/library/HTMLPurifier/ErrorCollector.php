@@ -213,5 +213,4 @@ class HTMLPurifier_ErrorCollector
  * Error collection class that enables HTML Purifier to report HTML
  * problems back to the user
  */
-\class_alias('Odigos\HTMLPurifier_ErrorCollector', 'HTMLPurifier_ErrorCollector', \false);
 // vim: et sw=4 sts=4

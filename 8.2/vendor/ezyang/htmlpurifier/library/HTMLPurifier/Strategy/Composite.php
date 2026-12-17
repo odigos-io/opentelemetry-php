@@ -29,5 +29,4 @@ abstract class HTMLPurifier_Strategy_Composite extends HTMLPurifier_Strategy
 /**
  * Composite strategy that runs multiple strategies on tokens.
  */
-\class_alias('Odigos\HTMLPurifier_Strategy_Composite', 'HTMLPurifier_Strategy_Composite', \false);
 // vim: et sw=4 sts=4

@@ -75,5 +75,4 @@ class HTMLPurifier_DefinitionCache_Decorator_Cleanup extends HTMLPurifier_Defini
  * Definition cache decorator class that cleans up the cache
  * whenever there is a cache miss.
  */
-\class_alias('Odigos\HTMLPurifier_DefinitionCache_Decorator_Cleanup', 'HTMLPurifier_DefinitionCache_Decorator_Cleanup', \false);
 // vim: et sw=4 sts=4

@@ -138,5 +138,4 @@ class HTMLPurifier_ConfigSchema_Builder_Xml extends \XMLWriter
  * Converts HTMLPurifier_ConfigSchema_Interchange to an XML format,
  * which can be further processed to generate documentation.
  */
-\class_alias('Odigos\HTMLPurifier_ConfigSchema_Builder_Xml', 'HTMLPurifier_ConfigSchema_Builder_Xml', \false);
 // vim: et sw=4 sts=4

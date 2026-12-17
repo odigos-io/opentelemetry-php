@@ -47,5 +47,4 @@ class HTMLPurifier_HTMLModule_List extends HTMLPurifier_HTMLModule
 /**
  * XHTML 1.1 List Module, defines list-oriented elements. Core Module.
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_List', 'HTMLPurifier_HTMLModule_List', \false);
 // vim: et sw=4 sts=4

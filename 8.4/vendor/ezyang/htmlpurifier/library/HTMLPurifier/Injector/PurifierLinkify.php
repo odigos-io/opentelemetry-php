@@ -64,5 +64,4 @@ class HTMLPurifier_Injector_PurifierLinkify extends HTMLPurifier_Injector
  * Injector that converts configuration directive syntax %Namespace.Directive
  * to links
  */
-\class_alias('Odigos\HTMLPurifier_Injector_PurifierLinkify', 'HTMLPurifier_Injector_PurifierLinkify', \false);
 // vim: et sw=4 sts=4

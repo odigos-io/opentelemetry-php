@@ -97,5 +97,4 @@ class HTMLPurifier_AttrDef_URI extends HTMLPurifier_AttrDef
  * Validates a URI as defined by RFC 3986.
  * @note Scheme-specific mechanics deferred to HTMLPurifier_URIScheme
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_URI', 'HTMLPurifier_AttrDef_URI', \false);
 // vim: et sw=4 sts=4

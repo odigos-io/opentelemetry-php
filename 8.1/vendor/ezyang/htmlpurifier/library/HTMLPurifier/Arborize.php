@@ -83,4 +83,3 @@ class HTMLPurifier_Arborize
  * @note This transformation is not an equivalence.  We mutate the input
  * token stream to make it so; see all [MUT] markers in code.
  */
-\class_alias('Odigos\HTMLPurifier_Arborize', 'HTMLPurifier_Arborize', \false);

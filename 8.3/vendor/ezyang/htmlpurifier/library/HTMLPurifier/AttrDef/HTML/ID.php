@@ -97,5 +97,4 @@ class HTMLPurifier_AttrDef_HTML_ID extends HTMLPurifier_AttrDef
  *          automatically generated, it will have already absorbed the
  *          blacklist. If you're hacking around, make sure you use load()!
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_HTML_ID', 'HTMLPurifier_AttrDef_HTML_ID', \false);
 // vim: et sw=4 sts=4

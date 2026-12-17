@@ -63,5 +63,4 @@ class HTMLPurifier_Doctype
  * @note This class is inspected by Printer_HTMLDefinition->renderDoctype.
  *       If structure changes, please update that function.
  */
-\class_alias('Odigos\HTMLPurifier_Doctype', 'HTMLPurifier_Doctype', \false);
 // vim: et sw=4 sts=4

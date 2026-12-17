@@ -49,5 +49,4 @@ class HTMLPurifier_AttrDef_CSS_Percentage extends HTMLPurifier_AttrDef
 /**
  * Validates a Percentage as defined by the CSS spec.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_Percentage', 'HTMLPurifier_AttrDef_CSS_Percentage', \false);
 // vim: et sw=4 sts=4

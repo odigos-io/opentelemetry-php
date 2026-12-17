@@ -45,5 +45,4 @@ class HTMLPurifier_AttrTransform_BoolToCSS extends HTMLPurifier_AttrTransform
 /**
  * Pre-transform that changes converts a boolean attribute to fixed CSS
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform_BoolToCSS', 'HTMLPurifier_AttrTransform_BoolToCSS', \false);
 // vim: et sw=4 sts=4

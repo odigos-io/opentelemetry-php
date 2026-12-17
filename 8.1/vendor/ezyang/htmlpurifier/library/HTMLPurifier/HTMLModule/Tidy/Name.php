@@ -31,5 +31,4 @@ class HTMLPurifier_HTMLModule_Tidy_Name extends HTMLPurifier_HTMLModule_Tidy
 /**
  * Name is deprecated, but allowed in strict doctypes, so only
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Tidy_Name', 'HTMLPurifier_HTMLModule_Tidy_Name', \false);
 // vim: et sw=4 sts=4

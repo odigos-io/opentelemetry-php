@@ -28,5 +28,4 @@ abstract class HTMLPurifier_Strategy
  * strategies provide plug points for extra configuration or even extra
  * features, such as custom tags, custom parsing of text, etc.
  */
-\class_alias('Odigos\HTMLPurifier_Strategy', 'HTMLPurifier_Strategy', \false);
 // vim: et sw=4 sts=4

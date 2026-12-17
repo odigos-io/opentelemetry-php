@@ -52,5 +52,4 @@ class HTMLPurifier_AttrDef_CSS_Composite extends HTMLPurifier_AttrDef
  * especially useful for CSS values, which often are a choice between
  * an enumerated set of predefined values or a flexible data type.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_Composite', 'HTMLPurifier_AttrDef_CSS_Composite', \false);
 // vim: et sw=4 sts=4

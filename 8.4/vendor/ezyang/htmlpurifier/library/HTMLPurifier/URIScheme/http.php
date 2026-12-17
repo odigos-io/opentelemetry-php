@@ -34,5 +34,4 @@ class HTMLPurifier_URIScheme_http extends HTMLPurifier_URIScheme
 /**
  * Validates http (HyperText Transfer Protocol) as defined by RFC 2616
  */
-\class_alias('Odigos\HTMLPurifier_URIScheme_http', 'HTMLPurifier_URIScheme_http', \false);
 // vim: et sw=4 sts=4

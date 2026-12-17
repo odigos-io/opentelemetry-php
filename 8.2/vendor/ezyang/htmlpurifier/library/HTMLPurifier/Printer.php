@@ -189,5 +189,4 @@ class HTMLPurifier_Printer
 }
 // OUT OF DATE, NEEDS UPDATING!
 // USE XMLWRITER!
-\class_alias('Odigos\HTMLPurifier_Printer', 'HTMLPurifier_Printer', \false);
 // vim: et sw=4 sts=4

@@ -13,5 +13,4 @@ class HTMLPurifier_HTMLModule_XMLCommonAttributes extends HTMLPurifier_HTMLModul
      */
     public $attr_collections = array('Lang' => array('xml:lang' => 'LanguageCode'));
 }
-\class_alias('Odigos\HTMLPurifier_HTMLModule_XMLCommonAttributes', 'HTMLPurifier_HTMLModule_XMLCommonAttributes', \false);
 // vim: et sw=4 sts=4

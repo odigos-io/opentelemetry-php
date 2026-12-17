@@ -52,5 +52,4 @@ abstract class HTMLPurifier_Definition
  * Super-class for definition datatype objects, implements serialization
  * functions for the class.
  */
-\class_alias('Odigos\HTMLPurifier_Definition', 'HTMLPurifier_Definition', \false);
 // vim: et sw=4 sts=4

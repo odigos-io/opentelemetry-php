@@ -428,5 +428,4 @@ class HTMLPurifier_Lexer_DirectLex extends HTMLPurifier_Lexer
  *
  * @todo Reread XML spec and document differences.
  */
-\class_alias('Odigos\HTMLPurifier_Lexer_DirectLex', 'HTMLPurifier_Lexer_DirectLex', \false);
 // vim: et sw=4 sts=4

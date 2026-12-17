@@ -29,5 +29,4 @@ class HTMLPurifier_HTMLModule_Tidy_Proprietary extends HTMLPurifier_HTMLModule_T
         return $r;
     }
 }
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Tidy_Proprietary', 'HTMLPurifier_HTMLModule_Tidy_Proprietary', \false);
 // vim: et sw=4 sts=4

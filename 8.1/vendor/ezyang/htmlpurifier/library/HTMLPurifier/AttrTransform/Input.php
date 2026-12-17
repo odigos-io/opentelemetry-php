@@ -56,5 +56,4 @@ class HTMLPurifier_AttrTransform_Input extends HTMLPurifier_AttrTransform
  * Performs miscellaneous cross attribute validation and filtering for
  * input elements. This is meant to be a post-transform.
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform_Input', 'HTMLPurifier_AttrTransform_Input', \false);
 // vim: et sw=4 sts=4

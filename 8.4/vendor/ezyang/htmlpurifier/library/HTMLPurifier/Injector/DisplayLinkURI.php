@@ -38,5 +38,4 @@ class HTMLPurifier_Injector_DisplayLinkURI extends HTMLPurifier_Injector
 /**
  * Injector that displays the URL of an anchor instead of linking to it, in addition to showing the text of the link.
  */
-\class_alias('Odigos\HTMLPurifier_Injector_DisplayLinkURI', 'HTMLPurifier_Injector_DisplayLinkURI', \false);
 // vim: et sw=4 sts=4

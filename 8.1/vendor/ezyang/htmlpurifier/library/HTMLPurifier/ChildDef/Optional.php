@@ -48,5 +48,4 @@ class HTMLPurifier_ChildDef_Optional extends HTMLPurifier_ChildDef_Required
  *       is to overload a returned false with an array.  Thus, it will never
  *       return false.
  */
-\class_alias('Odigos\HTMLPurifier_ChildDef_Optional', 'HTMLPurifier_ChildDef_Optional', \false);
 // vim: et sw=4 sts=4

@@ -122,5 +122,4 @@ class HTMLPurifier_ConfigSchema_ValidatorAtom
  * use-cases. We name this an 'atom' because it's ONLY for validations that
  * are independent and usually scalar.
  */
-\class_alias('Odigos\HTMLPurifier_ConfigSchema_ValidatorAtom', 'HTMLPurifier_ConfigSchema_ValidatorAtom', \false);
 // vim: et sw=4 sts=4

@@ -53,5 +53,4 @@ class HTMLPurifier_AttrTransform_ImgSpace extends HTMLPurifier_AttrTransform
 /**
  * Pre-transform that changes deprecated hspace and vspace attributes to CSS
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform_ImgSpace', 'HTMLPurifier_AttrTransform_ImgSpace', \false);
 // vim: et sw=4 sts=4

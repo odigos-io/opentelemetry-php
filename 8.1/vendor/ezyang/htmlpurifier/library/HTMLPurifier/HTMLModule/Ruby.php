@@ -31,5 +31,4 @@ class HTMLPurifier_HTMLModule_Ruby extends HTMLPurifier_HTMLModule
  * XHTML 1.1 Ruby Annotation Module, defines elements that indicate
  * short runs of text alongside base text for annotation or pronunciation.
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Ruby', 'HTMLPurifier_HTMLModule_Ruby', \false);
 // vim: et sw=4 sts=4

@@ -50,4 +50,3 @@ class m160313_153426_session_init extends Migration
  * @author Misbahul D Munir <misbahuldmunir@gmail.com>
  * @since 2.0.8
  */
-\class_alias('Odigos\m160313_153426_session_init', 'm160313_153426_session_init', \false);

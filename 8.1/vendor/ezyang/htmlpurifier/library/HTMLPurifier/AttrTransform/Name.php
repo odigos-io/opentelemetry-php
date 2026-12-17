@@ -33,5 +33,4 @@ class HTMLPurifier_AttrTransform_Name extends HTMLPurifier_AttrTransform
 /**
  * Pre-transform that changes deprecated name attribute to ID if necessary
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform_Name', 'HTMLPurifier_AttrTransform_Name', \false);
 // vim: et sw=4 sts=4

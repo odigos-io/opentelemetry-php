@@ -143,5 +143,4 @@ class HTMLPurifier_HTMLModule_Legacy extends HTMLPurifier_HTMLModule
  * as well as transform elements that don't have an implementation.
  * See docs/ref-strictness.txt for more details.
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Legacy', 'HTMLPurifier_HTMLModule_Legacy', \false);
 // vim: et sw=4 sts=4

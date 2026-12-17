@@ -40,5 +40,4 @@ class HTMLPurifier_ChildDef_Empty extends HTMLPurifier_ChildDef
  *          before child definitions are parsed in earnest by
  *          HTMLPurifier_Strategy_FixNesting.
  */
-\class_alias('Odigos\HTMLPurifier_ChildDef_Empty', 'HTMLPurifier_ChildDef_Empty', \false);
 // vim: et sw=4 sts=4

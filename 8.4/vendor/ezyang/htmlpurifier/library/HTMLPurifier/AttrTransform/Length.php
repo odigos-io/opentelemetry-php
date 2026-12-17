@@ -42,5 +42,4 @@ class HTMLPurifier_AttrTransform_Length extends HTMLPurifier_AttrTransform
 /**
  * Class for handling width/height length attribute transformations to CSS
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform_Length', 'HTMLPurifier_AttrTransform_Length', \false);
 // vim: et sw=4 sts=4

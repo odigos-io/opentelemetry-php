@@ -68,5 +68,4 @@ class HTMLPurifier_Filter
  * @note Methods are not declared abstract as it is perfectly legitimate
  *       for an implementation not to want anything to happen on a step
  */
-\class_alias('Odigos\HTMLPurifier_Filter', 'HTMLPurifier_Filter', \false);
 // vim: et sw=4 sts=4

@@ -43,5 +43,4 @@ class HTMLPurifier_TagTransform_Simple extends HTMLPurifier_TagTransform
  * and possibly add some styling. This will cover most of the deprecated
  * tag cases.
  */
-\class_alias('Odigos\HTMLPurifier_TagTransform_Simple', 'HTMLPurifier_TagTransform_Simple', \false);
 // vim: et sw=4 sts=4

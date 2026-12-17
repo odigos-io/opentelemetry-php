@@ -32,5 +32,4 @@ class HTMLPurifier_AttrTransform_Lang extends HTMLPurifier_AttrTransform
  * @note Theoretically speaking, this could be a pre-transform, but putting
  *       post is more efficient.
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform_Lang', 'HTMLPurifier_AttrTransform_Lang', \false);
 // vim: et sw=4 sts=4

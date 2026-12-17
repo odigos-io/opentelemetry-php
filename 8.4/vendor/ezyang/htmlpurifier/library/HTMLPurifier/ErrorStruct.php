@@ -71,5 +71,4 @@ class HTMLPurifier_ErrorStruct
  * to components of what they represent), but their main purpose is to hold
  * errors applying to whatever struct is being used.
  */
-\class_alias('Odigos\HTMLPurifier_ErrorStruct', 'HTMLPurifier_ErrorStruct', \false);
 // vim: et sw=4 sts=4

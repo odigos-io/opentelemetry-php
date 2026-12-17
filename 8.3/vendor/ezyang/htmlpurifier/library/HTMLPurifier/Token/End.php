@@ -29,5 +29,4 @@ class HTMLPurifier_Token_End extends HTMLPurifier_Token_Tag
  * is for optimization reasons, as under normal circumstances, the Lexers
  * do not pass attributes.
  */
-\class_alias('Odigos\HTMLPurifier_Token_End', 'HTMLPurifier_Token_End', \false);
 // vim: et sw=4 sts=4

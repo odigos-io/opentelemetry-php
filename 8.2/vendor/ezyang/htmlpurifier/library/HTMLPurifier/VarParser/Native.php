@@ -39,5 +39,4 @@ class HTMLPurifier_VarParser_Native extends HTMLPurifier_VarParser
  * this, it can represent all inputs; however, it is dangerous and cannot
  * be used by users.
  */
-\class_alias('Odigos\HTMLPurifier_VarParser_Native', 'HTMLPurifier_VarParser_Native', \false);
 // vim: et sw=4 sts=4

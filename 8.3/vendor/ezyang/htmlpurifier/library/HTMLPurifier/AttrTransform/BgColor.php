@@ -27,5 +27,4 @@ class HTMLPurifier_AttrTransform_BgColor extends HTMLPurifier_AttrTransform
 /**
  * Pre-transform that changes deprecated bgcolor attribute to CSS.
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform_BgColor', 'HTMLPurifier_AttrTransform_BgColor', \false);
 // vim: et sw=4 sts=4

@@ -92,5 +92,4 @@ abstract class HTMLPurifier_Token
 /**
  * Abstract base token class that all others inherit from.
  */
-\class_alias('Odigos\HTMLPurifier_Token', 'HTMLPurifier_Token', \false);
 // vim: et sw=4 sts=4

@@ -65,4 +65,3 @@ class m180523_151638_rbac_updates_indexes_without_prefix extends Migration
  * @author Sergey Gonimar <sergey.gonimar@gmail.com>
  * @since 2.0.16
  */
-\class_alias('Odigos\m180523_151638_rbac_updates_indexes_without_prefix', 'm180523_151638_rbac_updates_indexes_without_prefix', \false);

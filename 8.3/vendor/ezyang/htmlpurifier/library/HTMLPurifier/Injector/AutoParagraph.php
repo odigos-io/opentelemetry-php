@@ -321,5 +321,4 @@ class HTMLPurifier_Injector_AutoParagraph extends HTMLPurifier_Injector
  * @todo Ensure all states are unit tested, including variations as well.
  * @todo Make a graph of the flow control for this Injector.
  */
-\class_alias('Odigos\HTMLPurifier_Injector_AutoParagraph', 'HTMLPurifier_Injector_AutoParagraph', \false);
 // vim: et sw=4 sts=4

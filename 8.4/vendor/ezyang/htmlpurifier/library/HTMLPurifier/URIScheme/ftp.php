@@ -58,5 +58,4 @@ class HTMLPurifier_URIScheme_ftp extends HTMLPurifier_URIScheme
 /**
  * Validates ftp (File Transfer Protocol) URIs as defined by generic RFC 1738.
  */
-\class_alias('Odigos\HTMLPurifier_URIScheme_ftp', 'HTMLPurifier_URIScheme_ftp', \false);
 // vim: et sw=4 sts=4

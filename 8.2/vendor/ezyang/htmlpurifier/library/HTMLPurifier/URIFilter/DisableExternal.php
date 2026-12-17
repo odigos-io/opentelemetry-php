@@ -49,5 +49,4 @@ class HTMLPurifier_URIFilter_DisableExternal extends HTMLPurifier_URIFilter
         return \true;
     }
 }
-\class_alias('Odigos\HTMLPurifier_URIFilter_DisableExternal', 'HTMLPurifier_URIFilter_DisableExternal', \false);
 // vim: et sw=4 sts=4

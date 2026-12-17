@@ -44,5 +44,4 @@ class HTMLPurifier_AttrDef_HTML_Bool extends HTMLPurifier_AttrDef
 /**
  * Validates a boolean attribute
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_HTML_Bool', 'HTMLPurifier_AttrDef_HTML_Bool', \false);
 // vim: et sw=4 sts=4

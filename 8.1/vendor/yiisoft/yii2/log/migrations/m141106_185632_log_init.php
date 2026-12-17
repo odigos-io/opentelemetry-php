@@ -83,4 +83,3 @@ class m141106_185632_log_init extends Migration
  * @author Alexander Makarov <sam@rmcreative.ru>
  * @since 2.0.1
  */
-\class_alias('Odigos\m141106_185632_log_init', 'm141106_185632_log_init', \false);

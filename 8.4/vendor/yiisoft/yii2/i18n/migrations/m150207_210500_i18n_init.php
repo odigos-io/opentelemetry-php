@@ -52,4 +52,3 @@ class m150207_210500_i18n_init extends Migration
  * @author Dmitry Naumenko <d.naumenko.a@gmail.com>
  * @since 2.0.7
  */
-\class_alias('Odigos\m150207_210500_i18n_init', 'm150207_210500_i18n_init', \false);

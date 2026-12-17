@@ -311,5 +311,4 @@ class HTMLPurifier
  * @todo We need an easier way to inject strategies using the configuration
  *       object.
  */
-\class_alias('Odigos\HTMLPurifier', 'HTMLPurifier', \false);
 // vim: et sw=4 sts=4

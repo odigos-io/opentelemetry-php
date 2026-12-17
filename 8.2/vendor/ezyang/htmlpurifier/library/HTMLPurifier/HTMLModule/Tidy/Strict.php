@@ -37,5 +37,4 @@ class HTMLPurifier_HTMLModule_Tidy_Strict extends HTMLPurifier_HTMLModule_Tidy_X
         return new HTMLPurifier_ChildDef_StrictBlockquote($def->content_model);
     }
 }
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Tidy_Strict', 'HTMLPurifier_HTMLModule_Tidy_Strict', \false);
 // vim: et sw=4 sts=4

@@ -78,5 +78,4 @@ class HTMLPurifier_ConfigSchema_Interchange_Directive
 /**
  * Interchange component class describing configuration directives.
  */
-\class_alias('Odigos\HTMLPurifier_ConfigSchema_Interchange_Directive', 'HTMLPurifier_ConfigSchema_Interchange_Directive', \false);
 // vim: et sw=4 sts=4

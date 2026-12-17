@@ -11,5 +11,4 @@ class HTMLPurifier_VarParserException extends HTMLPurifier_Exception
 /**
  * Exception type for HTMLPurifier_VarParser
  */
-\class_alias('Odigos\HTMLPurifier_VarParserException', 'HTMLPurifier_VarParserException', \false);
 // vim: et sw=4 sts=4

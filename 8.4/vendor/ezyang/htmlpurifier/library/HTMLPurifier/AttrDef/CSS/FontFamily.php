@@ -197,5 +197,4 @@ class HTMLPurifier_AttrDef_CSS_FontFamily extends HTMLPurifier_AttrDef
 /**
  * Validates a font family list according to CSS spec
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_FontFamily', 'HTMLPurifier_AttrDef_CSS_FontFamily', \false);
 // vim: et sw=4 sts=4

@@ -37,5 +37,4 @@ class HTMLPurifier_Token_Comment extends HTMLPurifier_Token
 /**
  * Concrete comment token class. Generally will be ignored.
  */
-\class_alias('Odigos\HTMLPurifier_Token_Comment', 'HTMLPurifier_Token_Comment', \false);
 // vim: et sw=4 sts=4

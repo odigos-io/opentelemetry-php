@@ -184,4 +184,3 @@ class HTMLPurifier_Zipper
  * Nota bene: the current class gets confused if you try to store NULLs
  * in the list.
  */
-\class_alias('Odigos\HTMLPurifier_Zipper', 'HTMLPurifier_Zipper', \false);

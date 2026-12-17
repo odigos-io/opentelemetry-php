@@ -49,5 +49,4 @@ class HTMLPurifier_AttrDef_Switch
 /**
  * Decorator that, depending on a token, switches between two definitions.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_Switch', 'HTMLPurifier_AttrDef_Switch', \false);
 // vim: et sw=4 sts=4

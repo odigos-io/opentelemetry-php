@@ -30,5 +30,4 @@ class HTMLPurifier_HTMLModule_Bdo extends HTMLPurifier_HTMLModule
  * XHTML 1.1 Bi-directional Text Module, defines elements that
  * declare directionality of content. Text Extension Module.
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Bdo', 'HTMLPurifier_HTMLModule_Bdo', \false);
 // vim: et sw=4 sts=4

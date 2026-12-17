@@ -135,5 +135,4 @@ class HTMLPurifier_AttrCollections
 /**
  * Defines common attribute collections that modules reference
  */
-\class_alias('Odigos\HTMLPurifier_AttrCollections', 'HTMLPurifier_AttrCollections', \false);
 // vim: et sw=4 sts=4

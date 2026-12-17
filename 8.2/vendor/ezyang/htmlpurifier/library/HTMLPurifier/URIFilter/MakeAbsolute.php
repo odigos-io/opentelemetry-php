@@ -151,5 +151,4 @@ class HTMLPurifier_URIFilter_MakeAbsolute extends HTMLPurifier_URIFilter
     }
 }
 // does not support network paths
-\class_alias('Odigos\HTMLPurifier_URIFilter_MakeAbsolute', 'HTMLPurifier_URIFilter_MakeAbsolute', \false);
 // vim: et sw=4 sts=4

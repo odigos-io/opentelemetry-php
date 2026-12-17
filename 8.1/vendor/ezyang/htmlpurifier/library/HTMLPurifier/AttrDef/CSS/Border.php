@@ -56,5 +56,4 @@ class HTMLPurifier_AttrDef_CSS_Border extends HTMLPurifier_AttrDef
 /**
  * Validates the border property as defined by CSS.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_Border', 'HTMLPurifier_AttrDef_CSS_Border', \false);
 // vim: et sw=4 sts=4

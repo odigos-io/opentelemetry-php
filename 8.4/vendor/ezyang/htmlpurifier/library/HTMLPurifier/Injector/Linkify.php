@@ -59,5 +59,4 @@ class HTMLPurifier_Injector_Linkify extends HTMLPurifier_Injector
 /**
  * Injector that converts http, https and ftp text URLs to actual links.
  */
-\class_alias('Odigos\HTMLPurifier_Injector_Linkify', 'HTMLPurifier_Injector_Linkify', \false);
 // vim: et sw=4 sts=4

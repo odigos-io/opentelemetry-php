@@ -79,5 +79,4 @@ class HTMLPurifier_AttrDef_CSS_Number extends HTMLPurifier_AttrDef
 /**
  * Validates a number as defined by the CSS spec.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_Number', 'HTMLPurifier_AttrDef_CSS_Number', \false);
 // vim: et sw=4 sts=4

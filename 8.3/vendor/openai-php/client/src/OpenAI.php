@@ -22,4 +22,3 @@ final class OpenAI
         return new Factory();
     }
 }
-\class_alias('Odigos\OpenAI', 'OpenAI', \false);

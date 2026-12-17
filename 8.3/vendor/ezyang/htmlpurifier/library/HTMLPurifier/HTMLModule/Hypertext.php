@@ -31,5 +31,4 @@ class HTMLPurifier_HTMLModule_Hypertext extends HTMLPurifier_HTMLModule
 /**
  * XHTML 1.1 Hypertext Module, defines hypertext links. Core Module.
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Hypertext', 'HTMLPurifier_HTMLModule_Hypertext', \false);
 // vim: et sw=4 sts=4

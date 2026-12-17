@@ -13,5 +13,4 @@ class HTMLPurifier_HTMLModule_Tidy_Transitional extends HTMLPurifier_HTMLModule_
      */
     public $defaultLevel = 'heavy';
 }
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Tidy_Transitional', 'HTMLPurifier_HTMLModule_Tidy_Transitional', \false);
 // vim: et sw=4 sts=4

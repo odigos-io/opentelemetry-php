@@ -335,5 +335,4 @@ class HTMLPurifier_Lexer
  * without a lot of lookaheads to see when a tag is closed. This is a
  * limitation of the token system and some workarounds would be nice.
  */
-\class_alias('Odigos\HTMLPurifier_Lexer', 'HTMLPurifier_Lexer', \false);
 // vim: et sw=4 sts=4

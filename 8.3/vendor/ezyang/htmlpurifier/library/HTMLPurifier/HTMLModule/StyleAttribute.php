@@ -34,5 +34,4 @@ class HTMLPurifier_HTMLModule_StyleAttribute extends HTMLPurifier_HTMLModule
  * XHTML 1.1 Edit Module, defines editing-related elements. Text Extension
  * Module.
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_StyleAttribute', 'HTMLPurifier_HTMLModule_StyleAttribute', \false);
 // vim: et sw=4 sts=4

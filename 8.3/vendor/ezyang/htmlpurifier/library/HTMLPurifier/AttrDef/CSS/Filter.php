@@ -75,5 +75,4 @@ class HTMLPurifier_AttrDef_CSS_Filter extends HTMLPurifier_AttrDef
  * @note Currently supports the alpha filter. In the future, this will
  *       probably need an extensible framework
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_Filter', 'HTMLPurifier_AttrDef_CSS_Filter', \false);
 // vim: et sw=4 sts=4

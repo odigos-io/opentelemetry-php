@@ -193,7 +193,6 @@ class HTMLPurifier_Printer_ConfigForm extends HTMLPurifier_Printer
 /**
  * @todo Rewrite to use Interchange objects
  */
-\class_alias('Odigos\HTMLPurifier_Printer_ConfigForm', 'HTMLPurifier_Printer_ConfigForm', \false);
 /**
  * Printer decorator for directives that accept null
  */
@@ -252,7 +251,6 @@ class HTMLPurifier_Printer_ConfigForm_NullDecorator extends HTMLPurifier_Printer
 /**
  * Printer decorator for directives that accept null
  */
-\class_alias('Odigos\HTMLPurifier_Printer_ConfigForm_NullDecorator', 'HTMLPurifier_Printer_ConfigForm_NullDecorator', \false);
 /**
  * Swiss-army knife configuration form field printer
  */
@@ -353,7 +351,6 @@ class HTMLPurifier_Printer_ConfigForm_default extends HTMLPurifier_Printer
 /**
  * Swiss-army knife configuration form field printer
  */
-\class_alias('Odigos\HTMLPurifier_Printer_ConfigForm_default', 'HTMLPurifier_Printer_ConfigForm_default', \false);
 /**
  * Bool form field printer
  */
@@ -409,5 +406,4 @@ class HTMLPurifier_Printer_ConfigForm_bool extends HTMLPurifier_Printer
 /**
  * Bool form field printer
  */
-\class_alias('Odigos\HTMLPurifier_Printer_ConfigForm_bool', 'HTMLPurifier_Printer_ConfigForm_bool', \false);
 // vim: et sw=4 sts=4

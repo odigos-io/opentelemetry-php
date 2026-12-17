@@ -39,5 +39,4 @@ class HTMLPurifier_Strategy_ValidateAttributes extends HTMLPurifier_Strategy
 /**
  * Validate all attributes in the tokens.
  */
-\class_alias('Odigos\HTMLPurifier_Strategy_ValidateAttributes', 'HTMLPurifier_Strategy_ValidateAttributes', \false);
 // vim: et sw=4 sts=4

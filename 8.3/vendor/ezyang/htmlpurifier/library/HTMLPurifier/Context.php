@@ -84,5 +84,4 @@ class HTMLPurifier_Context
  * @note Since the variables Context deals with may not be objects,
  *       references are very important here! Do not remove!
  */
-\class_alias('Odigos\HTMLPurifier_Context', 'HTMLPurifier_Context', \false);
 // vim: et sw=4 sts=4

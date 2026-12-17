@@ -83,5 +83,4 @@ class HTMLPurifier_Injector_RemoveSpansWithoutAttributes extends HTMLPurifier_In
 /**
  * Injector that removes spans with no attributes
  */
-\class_alias('Odigos\HTMLPurifier_Injector_RemoveSpansWithoutAttributes', 'HTMLPurifier_Injector_RemoveSpansWithoutAttributes', \false);
 // vim: et sw=4 sts=4

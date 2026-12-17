@@ -50,5 +50,4 @@ class HTMLPurifier_URIScheme_tel extends HTMLPurifier_URIScheme
  * numbers so that they only include (possibly) a leading plus,
  * and then any number of digits and x'es.
  */
-\class_alias('Odigos\HTMLPurifier_URIScheme_tel', 'HTMLPurifier_URIScheme_tel', \false);
 // vim: et sw=4 sts=4

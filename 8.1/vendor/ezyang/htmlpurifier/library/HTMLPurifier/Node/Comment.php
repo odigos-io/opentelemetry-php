@@ -37,4 +37,3 @@ class HTMLPurifier_Node_Comment extends HTMLPurifier_Node
 /**
  * Concrete comment node class.
  */
-\class_alias('Odigos\HTMLPurifier_Node_Comment', 'HTMLPurifier_Node_Comment', \false);

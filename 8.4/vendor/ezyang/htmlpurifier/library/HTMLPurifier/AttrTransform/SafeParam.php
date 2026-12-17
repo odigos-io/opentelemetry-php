@@ -91,5 +91,4 @@ class HTMLPurifier_AttrTransform_SafeParam extends HTMLPurifier_AttrTransform
  * @warning
  *      This class expects an injector to add the necessary parameters tags.
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform_SafeParam', 'HTMLPurifier_AttrTransform_SafeParam', \false);
 // vim: et sw=4 sts=4

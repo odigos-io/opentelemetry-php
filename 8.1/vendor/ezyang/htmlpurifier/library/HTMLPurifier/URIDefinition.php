@@ -107,5 +107,4 @@ class HTMLPurifier_URIDefinition extends HTMLPurifier_Definition
         return \true;
     }
 }
-\class_alias('Odigos\HTMLPurifier_URIDefinition', 'HTMLPurifier_URIDefinition', \false);
 // vim: et sw=4 sts=4

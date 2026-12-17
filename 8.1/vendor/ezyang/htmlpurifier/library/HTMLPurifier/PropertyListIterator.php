@@ -41,5 +41,4 @@ class HTMLPurifier_PropertyListIterator extends \FilterIterator
 /**
  * Property list iterator. Do not instantiate this class directly.
  */
-\class_alias('Odigos\HTMLPurifier_PropertyListIterator', 'HTMLPurifier_PropertyListIterator', \false);
 // vim: et sw=4 sts=4

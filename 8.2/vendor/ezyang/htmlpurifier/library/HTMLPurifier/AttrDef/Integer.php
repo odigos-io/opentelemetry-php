@@ -88,5 +88,4 @@ class HTMLPurifier_AttrDef_Integer extends HTMLPurifier_AttrDef
  *       orphans, z-index, counter-increment, counter-reset.  Some of the
  *       HTML attributes, however, find use for a non-negative version of this.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_Integer', 'HTMLPurifier_AttrDef_Integer', \false);
 // vim: et sw=4 sts=4

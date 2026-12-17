@@ -110,5 +110,4 @@ class HTMLPurifier_ChildDef_Required extends HTMLPurifier_ChildDef
 /**
  * Definition that allows a set of elements, but disallows empty children.
  */
-\class_alias('Odigos\HTMLPurifier_ChildDef_Required', 'HTMLPurifier_ChildDef_Required', \false);
 // vim: et sw=4 sts=4

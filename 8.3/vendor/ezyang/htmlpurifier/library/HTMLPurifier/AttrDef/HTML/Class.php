@@ -45,4 +45,3 @@ class HTMLPurifier_AttrDef_HTML_Class extends HTMLPurifier_AttrDef_HTML_Nmtokens
 /**
  * Implements special behavior for class attribute (normally NMTOKENS)
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_HTML_Class', 'HTMLPurifier_AttrDef_HTML_Class', \false);

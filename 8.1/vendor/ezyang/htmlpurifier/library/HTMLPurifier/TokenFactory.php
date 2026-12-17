@@ -116,5 +116,4 @@ class HTMLPurifier_TokenFactory
  *       you'd want to use an abstract factory).
  * @todo Port DirectLex to use this
  */
-\class_alias('Odigos\HTMLPurifier_TokenFactory', 'HTMLPurifier_TokenFactory', \false);
 // vim: et sw=4 sts=4

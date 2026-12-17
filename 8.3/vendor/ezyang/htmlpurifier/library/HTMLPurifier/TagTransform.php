@@ -35,5 +35,4 @@ abstract class HTMLPurifier_TagTransform
 /**
  * Defines a mutation of an obsolete tag into a valid tag.
  */
-\class_alias('Odigos\HTMLPurifier_TagTransform', 'HTMLPurifier_TagTransform', \false);
 // vim: et sw=4 sts=4

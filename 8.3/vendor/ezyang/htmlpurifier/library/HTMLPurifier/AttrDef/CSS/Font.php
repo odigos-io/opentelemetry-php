@@ -152,5 +152,4 @@ class HTMLPurifier_AttrDef_CSS_Font extends HTMLPurifier_AttrDef
 /**
  * Validates shorthand CSS property font.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_Font', 'HTMLPurifier_AttrDef_CSS_Font', \false);
 // vim: et sw=4 sts=4

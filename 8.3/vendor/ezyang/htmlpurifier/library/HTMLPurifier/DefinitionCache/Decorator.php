@@ -98,5 +98,4 @@ class HTMLPurifier_DefinitionCache_Decorator extends HTMLPurifier_DefinitionCach
         return $this->cache->cleanup($config);
     }
 }
-\class_alias('Odigos\HTMLPurifier_DefinitionCache_Decorator', 'HTMLPurifier_DefinitionCache_Decorator', \false);
 // vim: et sw=4 sts=4

@@ -83,5 +83,4 @@ class HTMLPurifier_AttrDef_URI_IPv6 extends HTMLPurifier_AttrDef_URI_IPv4
  * @note This function requires brackets to have been removed from address
  *       in URI.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_URI_IPv6', 'HTMLPurifier_AttrDef_URI_IPv6', \false);
 // vim: et sw=4 sts=4

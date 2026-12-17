@@ -61,5 +61,4 @@ class HTMLPurifier_ChildDef_Chameleon extends HTMLPurifier_ChildDef
  * definitions depending on context.  While this somewhat generalized,
  * it is specifically intended for those two tags.
  */
-\class_alias('Odigos\HTMLPurifier_ChildDef_Chameleon', 'HTMLPurifier_ChildDef_Chameleon', \false);
 // vim: et sw=4 sts=4

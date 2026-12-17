@@ -166,5 +166,4 @@ class HTMLPurifier_ConfigSchema
 /**
  * Configuration definition, defines directives and their defaults.
  */
-\class_alias('Odigos\HTMLPurifier_ConfigSchema', 'HTMLPurifier_ConfigSchema', \false);
 // vim: et sw=4 sts=4

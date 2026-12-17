@@ -53,5 +53,4 @@ class HTMLPurifier_ConfigSchema_Interchange_Id
 /**
  * Represents a directive ID in the interchange format.
  */
-\class_alias('Odigos\HTMLPurifier_ConfigSchema_Interchange_Id', 'HTMLPurifier_ConfigSchema_Interchange_Id', \false);
 // vim: et sw=4 sts=4

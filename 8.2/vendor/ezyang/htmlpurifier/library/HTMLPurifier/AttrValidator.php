@@ -146,5 +146,4 @@ class HTMLPurifier_AttrValidator
  * very well. The only reason we factored this out was because RemoveForeignElements
  * also needed it besides ValidateAttributes.
  */
-\class_alias('Odigos\HTMLPurifier_AttrValidator', 'HTMLPurifier_AttrValidator', \false);
 // vim: et sw=4 sts=4

@@ -19,5 +19,4 @@ class HTMLPurifier_URIScheme_https extends HTMLPurifier_URIScheme_http
 /**
  * Validates https (Secure HTTP) according to http scheme.
  */
-\class_alias('Odigos\HTMLPurifier_URIScheme_https', 'HTMLPurifier_URIScheme_https', \false);
 // vim: et sw=4 sts=4

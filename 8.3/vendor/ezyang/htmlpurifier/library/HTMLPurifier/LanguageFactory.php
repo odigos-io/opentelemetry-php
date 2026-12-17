@@ -186,5 +186,4 @@ class HTMLPurifier_LanguageFactory
  *       has been entirely rewritten
  * @todo Serialized cache for languages
  */
-\class_alias('Odigos\HTMLPurifier_LanguageFactory', 'HTMLPurifier_LanguageFactory', \false);
 // vim: et sw=4 sts=4

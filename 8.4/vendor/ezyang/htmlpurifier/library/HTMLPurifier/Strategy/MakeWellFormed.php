@@ -559,7 +559,6 @@ class HTMLPurifier_Strategy_MakeWellFormed extends HTMLPurifier_Strategy
  *        Purifier, we may rely on our infrastructure to close it for us
  *        and shouldn't report an error to the user [TagClosedAuto].
  */
-\class_alias('Odigos\HTMLPurifier_Strategy_MakeWellFormed', 'HTMLPurifier_Strategy_MakeWellFormed', \false);
 // Note [Injector skips]
 // ~~~~~~~~~~~~~~~~~~~~~
 // When I originally designed this class, the idea behind the 'skip'

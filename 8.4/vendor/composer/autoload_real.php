@@ -29,6 +29,7 @@ class ComposerAutoloaderInitad71af55127eb66bd3337fbd94c85209
         require __DIR__ . '/autoload_static.php';
         call_user_func(\Composer\Autoload\ComposerStaticInitad71af55127eb66bd3337fbd94c85209::getInitializer($loader));
 
+        $loader->setClassMapAuthoritative(true);
         $loader->register(true);
 
         $filesToLoad = \Composer\Autoload\ComposerStaticInitad71af55127eb66bd3337fbd94c85209::$files;

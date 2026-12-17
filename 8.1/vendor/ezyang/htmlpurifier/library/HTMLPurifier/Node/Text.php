@@ -56,5 +56,4 @@ class HTMLPurifier_Node_Text extends HTMLPurifier_Node
  * does have a "tag name" called #PCDATA, which is how the DTD represents it
  * in permissible child nodes.
  */
-\class_alias('Odigos\HTMLPurifier_Node_Text', 'HTMLPurifier_Node_Text', \false);
 // vim: et sw=4 sts=4
