@@ -2,7 +2,6 @@
 
 namespace Odigos\Illuminate\Foundation\Cloud;
 
-use Odigos\Illuminate\Foundation\Cloud;
 use RuntimeException;
 use Throwable;
 class Events
@@ -13,6 +12,12 @@ class Events
      * @var resource|null
      */
     protected $socket = null;
+    /**
+     * The cloud socket factory.
+     *
+     * @var callable|null
+     */
+    public static $socketFactory = null;
     /**
      * Create a new instance.
      */
@@ -25,31 +30,34 @@ class Events
      *
      * @param  array<string, mixed>  $payload
      */
-    public function emit(array $payload): void
+    public function emit(array $payload): bool
     {
-        $this->emitMany([$payload]);
+        if ($payload === []) {
+            return \true;
+        }
+        return $this->emitMany([$payload]);
     }
     /**
      * Emit many events.
      *
      * @param  list<array<string, mixed>>  $payloads
      */
-    public function emitMany(array $payloads): void
+    public function emitMany(array $payloads): bool
     {
         if ($payloads === []) {
-            return;
+            return \true;
         }
         try {
             $this->ensureConnected();
             $this->write($this->format($payloads));
-        } catch (Throwable) {
-            //
+            return \true;
+        } catch (Throwable $e) {
+            error_log('Laravel Cloud: EVENTS_DROPPED ' . json_encode(['events' => count($payloads), 'exception' => $e::class, 'message' => $e->getMessage()], \JSON_UNESCAPED_SLASHES | \JSON_UNESCAPED_UNICODE | \JSON_INVALID_UTF8_SUBSTITUTE));
+            return \false;
         }
     }
     /**
      * Write the payload to the socket.
-     *
-     * @param  list<array<string, mixed>>  $payloads
      */
     protected function write(string $payload): void
     {
@@ -82,6 +90,8 @@ class Events
      * Format the payload.
      *
      * @param  list<array<string, mixed>>  $payloads
+     *
+     * @throws \JsonException
      */
     protected function format(array $payloads): string
     {
@@ -106,7 +116,10 @@ class Events
      */
     protected function connect(): void
     {
-        $socket = stream_socket_client(address: $this->address, error_code: $errorCode, error_message: $errorMessage, timeout: 2, flags: \STREAM_CLIENT_CONNECT | \STREAM_CLIENT_PERSISTENT);
+        $factory = static::$socketFactory ?? stream_socket_client(...);
+        $errorCode = null;
+        $errorMessage = null;
+        $socket = $factory(address: $this->address, error_code: $errorCode, error_message: $errorMessage, timeout: 2, flags: \STREAM_CLIENT_CONNECT | \STREAM_CLIENT_PERSISTENT);
         if ($socket === \false) {
             throw new RuntimeException("Failed connecting to the socket: {$errorMessage} [{$errorCode}]");
         }

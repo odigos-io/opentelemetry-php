@@ -3,6 +3,7 @@
 namespace Odigos\Illuminate\Validation;
 
 use Odigos\Illuminate\Support\Arr;
+use Odigos\Illuminate\Support\UndefinedValue;
 class ValidationData
 {
     /**
@@ -44,7 +45,7 @@ class ValidationData
     protected static function extractValuesForWildcards($masterData, $data, $attribute)
     {
         $keys = [];
-        $pattern = str_replace('\*', '[^\.]+', preg_quote($attribute, '/'));
+        $pattern = str_replace('\*', '[^\.]*', preg_quote($attribute, '/'));
         foreach ($data as $key => $value) {
             if ((bool) preg_match('/^' . $pattern . '/', $key, $matches)) {
                 $keys[] = $matches[0];
@@ -69,8 +70,8 @@ class ValidationData
     public static function extractDataFromPath($attribute, $masterData)
     {
         $results = [];
-        $value = Arr::get($masterData, $attribute, '__missing__');
-        if ($value !== '__missing__') {
+        $value = Arr::get($masterData, $attribute, new UndefinedValue());
+        if (!$value instanceof UndefinedValue) {
             Arr::set($results, $attribute, $value);
         }
         return $results;

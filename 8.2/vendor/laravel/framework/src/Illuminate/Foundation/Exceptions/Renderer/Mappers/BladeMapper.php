@@ -95,7 +95,7 @@ class BladeMapper
      * @param  string  $compiledPath
      * @return string|null
      */
-    protected function findCompiledView(string $compiledPath)
+    public function findCompiledView(string $compiledPath)
     {
         return once(fn() => $this->getKnownPaths())[$compiledPath] ?? null;
     }
@@ -145,7 +145,7 @@ class BladeMapper
      * @param  int  $compiledLineNumber
      * @return int
      */
-    protected function detectLineNumber(string $filename, int $compiledLineNumber)
+    public function detectLineNumber(string $filename, int $compiledLineNumber)
     {
         $map = $this->compileSourcemap((string) file_get_contents($filename));
         return $this->findClosestLineNumberMapping($map, $compiledLineNumber);

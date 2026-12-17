@@ -214,7 +214,7 @@ trait ReplacesAttributes
      */
     protected function replaceMissingUnless($message, $attribute, $rule, $parameters)
     {
-        return str_replace([':other', ':value'], [$this->getDisplayableAttribute($parameters[0]), $this->getDisplayableValue($parameters[0], $parameters[1])], $message);
+        return strtr($message, [':other' => $this->getDisplayableAttribute($parameters[0]), ':value' => $this->getDisplayableValue($parameters[0], $parameters[1])]);
     }
     /**
      * Replace all place-holders for the missing_with rule.
@@ -227,7 +227,7 @@ trait ReplacesAttributes
      */
     protected function replaceMissingWith($message, $attribute, $rule, $parameters)
     {
-        return str_replace([':values', ':VALUES', ':Values'], [implode(' / ', $this->getAttributeList($parameters)), Str::upper(implode(' / ', $this->getAttributeList($parameters))), implode(' / ', array_map(Str::ucfirst(...), $this->getAttributeList($parameters)))], $message);
+        return strtr($message, [':values' => implode(' / ', $this->getAttributeList($parameters)), ':VALUES' => Str::upper(implode(' / ', $this->getAttributeList($parameters))), ':Values' => implode(' / ', array_map(Str::ucfirst(...), $this->getAttributeList($parameters)))]);
     }
     /**
      * Replace all place-holders for the missing_with_all rule.
@@ -269,7 +269,7 @@ trait ReplacesAttributes
         foreach ($parameters as &$parameter) {
             $parameter = $this->getDisplayableValue($attribute, $parameter);
         }
-        return str_replace([':values', ':VALUES', ':Values'], [implode(', ', $parameters), Str::upper(implode(', ', $parameters)), implode(', ', array_map(Str::ucfirst(...), $parameters))], $message);
+        return strtr($message, [':values' => implode(', ', $parameters), ':VALUES' => Str::upper(implode(', ', $parameters)), ':Values' => implode(', ', array_map(Str::ucfirst(...), $parameters))]);
     }
     /**
      * Replace all place-holders for the not_in rule.
@@ -387,7 +387,7 @@ trait ReplacesAttributes
      */
     protected function replacePresentWith($message, $attribute, $rule, $parameters)
     {
-        return str_replace([':values', ':VALUES', ':Values'], [implode(' / ', $this->getAttributeList($parameters)), Str::upper(implode(' / ', $this->getAttributeList($parameters))), implode(' / ', array_map(Str::ucfirst(...), $this->getAttributeList($parameters)))], $message);
+        return strtr($message, [':values' => implode(' / ', $this->getAttributeList($parameters)), ':VALUES' => Str::upper(implode(' / ', $this->getAttributeList($parameters))), ':Values' => implode(' / ', array_map(Str::ucfirst(...), $this->getAttributeList($parameters)))]);
     }
     /**
      * Replace all place-holders for the present_with_all rule.
@@ -413,7 +413,7 @@ trait ReplacesAttributes
      */
     protected function replaceRequiredWith($message, $attribute, $rule, $parameters)
     {
-        return str_replace([':values', ':VALUES', ':Values'], [implode(' / ', $this->getAttributeList($parameters)), Str::upper(implode(' / ', $this->getAttributeList($parameters))), implode(' / ', array_map(Str::ucfirst(...), $this->getAttributeList($parameters)))], $message);
+        return strtr($message, [':values' => implode(' / ', $this->getAttributeList($parameters)), ':VALUES' => Str::upper(implode(' / ', $this->getAttributeList($parameters))), ':Values' => implode(' / ', array_map(Str::ucfirst(...), $this->getAttributeList($parameters)))]);
     }
     /**
      * Replace all place-holders for the required_with_all rule.
@@ -578,7 +578,7 @@ trait ReplacesAttributes
         foreach (array_slice($parameters, 1) as $value) {
             $values[] = $this->getDisplayableValue($parameters[0], $value);
         }
-        return str_replace([':other', ':OTHER', ':Other', ':values', ':VALUES', ':Values'], [$other, Str::upper($other), Str::ucfirst($other), implode(', ', $values), Str::upper(implode(', ', $values)), implode(', ', array_map(Str::ucfirst(...), $values))], $message);
+        return strtr($message, [':other' => $other, ':OTHER' => Str::upper($other), ':Other' => Str::ucfirst($other), ':values' => implode(', ', $values), ':VALUES' => Str::upper(implode(', ', $values)), ':Values' => implode(', ', array_map(Str::ucfirst(...), $values))]);
     }
     /**
      * Replace all place-holders for the prohibited_if rule.
@@ -643,7 +643,7 @@ trait ReplacesAttributes
      */
     protected function replaceProhibits($message, $attribute, $rule, $parameters)
     {
-        return str_replace([':other', ':OTHER', ':Other'], [implode(' / ', $this->getAttributeList($parameters)), Str::upper(implode(' / ', $this->getAttributeList($parameters))), implode(' / ', array_map(Str::ucfirst(...), $this->getAttributeList($parameters)))], $message);
+        return strtr($message, [':other' => implode(' / ', $this->getAttributeList($parameters)), ':OTHER' => Str::upper(implode(' / ', $this->getAttributeList($parameters))), ':Other' => implode(' / ', array_map(Str::ucfirst(...), $this->getAttributeList($parameters)))]);
     }
     /**
      * Replace all place-holders for the same rule.
@@ -821,6 +821,6 @@ trait ReplacesAttributes
         $fn = [fn($v) => $v, Str::upper(...), Str::ucfirst(...)];
         $cases = array_reduce(array_keys($mapping), fn(array $carry, string $placeholder) => [...$carry, ...array_map(fn(callable $fn) => ':' . $fn($placeholder), $fn)], []);
         $replacements = array_reduce(array_values($mapping), fn(array $carry, string $parameter) => [...$carry, ...array_map(fn(callable $fn) => $fn($parameter), $fn)], []);
-        return str_replace($cases, $replacements, $message);
+        return strtr($message, array_combine($cases, $replacements));
     }
 }

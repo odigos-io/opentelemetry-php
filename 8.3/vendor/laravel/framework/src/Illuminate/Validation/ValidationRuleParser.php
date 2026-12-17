@@ -111,7 +111,7 @@ class ValidationRuleParser
         if ($rule instanceof InvokableRule || $rule instanceof ValidationRule) {
             $rule = InvokableValidationRule::make($rule);
         }
-        if (!is_object($rule) || $rule instanceof RuleContract || $rule instanceof Exists && $rule->queryCallbacks() || $rule instanceof Unique && $rule->queryCallbacks()) {
+        if (!is_object($rule) || $rule instanceof RuleContract || $rule instanceof Exists && $rule->queryConditions() || $rule instanceof Unique && $rule->queryConditions()) {
             return $rule;
         }
         if ($rule instanceof CompilableRules) {
