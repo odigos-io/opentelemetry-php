@@ -6,7 +6,9 @@ use BackedEnum;
 use Odigos\Illuminate\Container\Container;
 use Odigos\Illuminate\Support\Collection;
 use Odigos\Illuminate\Support\Str;
+use Odigos\Illuminate\View\Compilers\BladeCompiler;
 use Odigos\Illuminate\View\Compilers\ComponentTagCompiler;
+use InvalidArgumentException;
 use function Odigos\Illuminate\Support\enum_value;
 class DynamicComponent extends Component
 {
@@ -29,6 +31,18 @@ class DynamicComponent extends Component
      */
     protected static $componentClasses = [];
     /**
+     * The names of the attributes that were bound on the component tag.
+     *
+     * @var array
+     */
+    protected $boundAttributes = [];
+    /**
+     * The methods that should be ignored.
+     *
+     * @var array
+     */
+    protected $except = ['withBoundAttributes'];
+    /**
      * Create a new component instance.
      *
      * @param  \BackedEnum|string  $component
@@ -36,6 +50,9 @@ class DynamicComponent extends Component
     public function __construct(BackedEnum|string $component)
     {
         $this->component = (string) enum_value($component);
+        if (!preg_match('/^[\w\-:.]+$/', $this->component)) {
+            throw new InvalidArgumentException("Invalid component name [{$this->component}].");
+        }
     }
     /**
      * Get the view / contents that represent the component.
@@ -61,8 +78,42 @@ namespace Odigos;
 EOF;
         return function ($data) use ($template) {
             $bindings = $this->bindings($class = $this->classForComponent());
+            foreach ($bindings as $key) {
+                if (!preg_match('/^[\w\-:.]+$/', $key)) {
+                    throw new InvalidArgumentException("Invalid attribute name [{$key}] for component [{$this->component}].");
+                }
+            }
             return str_replace(['{{ component }}', '{{ props }}', '{{ bindings }}', '{{ attributes }}', '{{ slots }}', '{{ defaultSlot }}'], [$this->component, $this->compileProps($bindings), $this->compileBindings($bindings), class_exists($class) ? '{{ $attributes }}' : '', $this->compileSlots($data['__laravel_slots']), '{{ $slot ?? "" }}'], $template);
         };
+    }
+    /**
+     * Set the names of the attributes that were bound on the component tag.
+     *
+     * @param  array  $attributes
+     * @return $this
+     */
+    public function withBoundAttributes(array $attributes)
+    {
+        $this->boundAttributes = $attributes;
+        return $this;
+    }
+    /**
+     * Set the extra attributes that the component should make available.
+     *
+     * @param  array  $attributes
+     * @return $this
+     */
+    public function withAttributes(array $attributes)
+    {
+        if ($this->boundAttributes && class_exists($class = $this->classForComponent())) {
+            [$data] = $this->compiler()->partitionDataAndAttributes($class, $attributes);
+            foreach ($this->boundAttributes as $key) {
+                if (array_key_exists($key, $attributes) && !$data->has($key)) {
+                    $attributes[$key] = BladeCompiler::sanitizeComponentAttribute($attributes[$key]);
+                }
+            }
+        }
+        return parent::withAttributes($attributes);
     }
     /**
      * Compile the @props directive for the component.
@@ -97,7 +148,11 @@ EOF;
      */
     protected function compileSlots(array $slots)
     {
-        return (new Collection($slots))->map(fn($slot, $name) => $name === '__default' ? null : '<x-slot name="' . $name . '" ' . (string) $slot->attributes . '>{{ $' . $name . ' }}</x-slot>')->filter()->implode(\PHP_EOL);
+        return (new Collection($slots))->each(function ($slot, $name) {
+            if (!preg_match('/^[a-zA-Z_]\w*$/', $name)) {
+                throw new InvalidArgumentException("Invalid slot name [{$name}] for component [{$this->component}].");
+            }
+        })->map(fn($slot, $name) => $name === '__default' ? null : '<x-slot name="' . $name . '" :attributes="$' . $name . '->attributes">{{ $' . $name . ' }}</x-slot>')->filter()->implode(\PHP_EOL);
     }
     /**
      * Get the class for the current component.

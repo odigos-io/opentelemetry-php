@@ -42,7 +42,7 @@ class Application extends Container implements ApplicationContract, CachesConfig
      *
      * @var string
      */
-    const VERSION = '12.69.3';
+    const VERSION = '12.77.0';
     /**
      * The base path for the Laravel installation.
      *
@@ -267,8 +267,8 @@ class Application extends Container implements ApplicationContract, CachesConfig
         if (!laravel_cloud()) {
             return;
         }
-        $this['events']->listen('bootstrapping: *', fn($bootstrapper) => Cloud::bootstrapperBootstrapping($this, Str::after($bootstrapper, 'bootstrapping: ')));
-        $this['events']->listen('bootstrapped: *', fn($bootstrapper) => Cloud::bootstrapperBootstrapped($this, Str::after($bootstrapper, 'bootstrapped: ')));
+        $this['events']->listen('bootstrapping: *', fn($bootstrapper) => CloudBootstrapper::bootstrapping($this, Str::after($bootstrapper, 'bootstrapping: ')));
+        $this['events']->listen('bootstrapped: *', fn($bootstrapper) => CloudBootstrapper::bootstrapped($this, Str::after($bootstrapper, 'bootstrapped: ')));
     }
     /**
      * Run the given array of bootstrap classes.

@@ -73,7 +73,7 @@ class RouteUrlGenerator
         if (!$absolute) {
             $uri = preg_replace('#^(//|[^/?])+#', '', $uri);
             if ($base = $this->request->getBaseUrl()) {
-                $uri = preg_replace('#^' . $base . '#i', '', $uri);
+                $uri = preg_replace('#^' . preg_quote($base, '#') . '#i', '', $uri);
             }
             return '/' . ltrim($uri, '/');
         }
@@ -287,11 +287,16 @@ class RouteUrlGenerator
     /**
      * Encode a parameter value that is being substituted into a route URI.
      *
+     * Values wrapped in an EncodedParameter are already URL encoded and are used as-is.
+     *
      * @param  mixed  $value
      * @return mixed
      */
     protected function encodeParameter($value)
     {
+        if ($value instanceof EncodedParameter) {
+            return $value->value();
+        }
         return is_string($value) || $value instanceof Stringable ? strtr((string) $value, ['%' => '%25', '?' => '%3F', '#' => '%23']) : $value;
     }
     /**
@@ -331,7 +336,7 @@ class RouteUrlGenerator
         // parameters that are in the array and add them to the query string or we
         // will make the initial query string if it wasn't started with strings.
         if (count($keyed) < count($parameters)) {
-            $query .= '&' . implode('&', $this->getNumericParameters($parameters));
+            $query .= '&' . implode('&', array_map(fn($value) => $value instanceof EncodedParameter ? $value->value() : rawurlencode((string) $value), $this->getNumericParameters($parameters)));
         }
         $query = trim($query, '&');
         return $query === '' ? '' : "?{$query}";

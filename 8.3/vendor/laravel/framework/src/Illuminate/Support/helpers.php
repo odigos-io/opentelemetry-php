@@ -7,6 +7,7 @@ use Odigos\Illuminate\Contracts\Support\DeferringDisplayableValue;
 use Odigos\Illuminate\Contracts\Support\Htmlable;
 use Odigos\Illuminate\Database\Eloquent\Model;
 use Odigos\Illuminate\Support\Arr;
+use Odigos\Illuminate\Support\EncodedHtmlString;
 use Odigos\Illuminate\Support\Env;
 use Odigos\Illuminate\Support\Fluent;
 use Odigos\Illuminate\Support\HigherOrderTapProxy;
@@ -116,7 +117,7 @@ if (!\function_exists('Odigos\e')) {
         if ($value instanceof \BackedEnum) {
             $value = $value->value;
         }
-        return \htmlspecialchars($value ?? '', \ENT_QUOTES | \ENT_SUBSTITUTE, 'UTF-8', $doubleEncode);
+        return (new EncodedHtmlString($value ?? '', $doubleEncode))->toHtml();
     }
 }
 if (!\function_exists('Odigos\env')) {
