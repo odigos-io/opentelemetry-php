@@ -42,4 +42,3 @@ class HTMLPurifier_AttrTransform_TargetNoopener extends HTMLPurifier_AttrTransfo
  * to do phishing.
  * This transform is controlled by %HTML.TargetNoopener.
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform_TargetNoopener', 'HTMLPurifier_AttrTransform_TargetNoopener', \false);

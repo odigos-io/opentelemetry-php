@@ -39,7 +39,6 @@ class Yii extends \Odigos\yii\BaseYii
  * @template TUserIdentity of \yii\web\IdentityInterface
  * @extends \yii\BaseYii<TUserIdentity>
  */
-\class_alias('Odigos\Yii', 'Yii', \false);
 \spl_autoload_register(['Odigos\Yii', 'autoload'], \true, \true);
 Yii::$classMap = require __DIR__ . '/classes.php';
 Yii::$container = new yii\di\Container();

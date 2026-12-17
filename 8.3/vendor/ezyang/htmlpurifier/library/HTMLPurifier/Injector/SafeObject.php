@@ -105,5 +105,4 @@ class HTMLPurifier_Injector_SafeObject extends HTMLPurifier_Injector
  * Adds important param elements to inside of object in order to make
  * things safe.
  */
-\class_alias('Odigos\HTMLPurifier_Injector_SafeObject', 'HTMLPurifier_Injector_SafeObject', \false);
 // vim: et sw=4 sts=4

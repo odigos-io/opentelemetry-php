@@ -19,5 +19,4 @@ class HTMLPurifier_URIFilter_DisableResources extends HTMLPurifier_URIFilter
         return !$context->get('EmbeddedURI', \true);
     }
 }
-\class_alias('Odigos\HTMLPurifier_URIFilter_DisableResources', 'HTMLPurifier_URIFilter_DisableResources', \false);
 // vim: et sw=4 sts=4

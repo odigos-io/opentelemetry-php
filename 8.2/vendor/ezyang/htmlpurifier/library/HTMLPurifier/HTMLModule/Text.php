@@ -76,5 +76,4 @@ class HTMLPurifier_HTMLModule_Text extends HTMLPurifier_HTMLModule
  *       sub-modules, but the code is internally structured to reflect
  *       these distinctions.
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Text', 'HTMLPurifier_HTMLModule_Text', \false);
 // vim: et sw=4 sts=4

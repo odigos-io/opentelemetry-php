@@ -65,5 +65,4 @@ INSIDE HTML PURIFIER DOCUMENTS. USE ONLY WITH TRUSTED USER INPUT!!!
  * for executable scripts.
  * @note This module does not contain inline scripting elements
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Scripting', 'HTMLPurifier_HTMLModule_Scripting', \false);
 // vim: et sw=4 sts=4

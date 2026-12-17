@@ -194,5 +194,4 @@ class HTMLPurifier_ConfigSchema_InterchangeBuilder
         }
     }
 }
-\class_alias('Odigos\HTMLPurifier_ConfigSchema_InterchangeBuilder', 'HTMLPurifier_ConfigSchema_InterchangeBuilder', \false);
 // vim: et sw=4 sts=4

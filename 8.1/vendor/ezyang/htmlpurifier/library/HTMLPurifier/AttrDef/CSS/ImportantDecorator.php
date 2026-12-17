@@ -55,5 +55,4 @@ class HTMLPurifier_AttrDef_CSS_ImportantDecorator extends HTMLPurifier_AttrDef
 /**
  * Decorator which enables !important to be used in CSS values.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_ImportantDecorator', 'HTMLPurifier_AttrDef_CSS_ImportantDecorator', \false);
 // vim: et sw=4 sts=4

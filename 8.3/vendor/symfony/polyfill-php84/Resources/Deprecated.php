@@ -22,5 +22,4 @@ if (\PHP_VERSION_ID < 80400) {
             $this->since = $since;
         }
     }
-    \class_alias('Odigos\Deprecated', 'Deprecated', \false);
 }

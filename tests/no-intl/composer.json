@@ -1,9 +1,15 @@
 {
     "name": "odigos/php-agent-no-intl-check",
-    "description": "Application side of the no-intl agent check: makes an outgoing Symfony HttpClient request.",
+    "description": "Application side of the agent compatibility checks: makes an outgoing Symfony HttpClient request and loads libraries whose names the agent's bundled copies must not claim.",
     "type": "project",
     "license": "Apache-2.0",
     "require": {
-        "symfony/http-client": "^6.4 || ^7.0 || ^8.0"
+        "symfony/http-client": "^6.4 || ^7.0 || ^8.0",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
     }
 }

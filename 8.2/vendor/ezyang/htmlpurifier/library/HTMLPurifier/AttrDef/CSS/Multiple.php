@@ -78,5 +78,4 @@ class HTMLPurifier_AttrDef_CSS_Multiple extends HTMLPurifier_AttrDef
  *       can only be used alone: it will never manifest as part of a multi
  *       shorthand declaration.  Thus, this class does not allow inherit.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_Multiple', 'HTMLPurifier_AttrDef_CSS_Multiple', \false);
 // vim: et sw=4 sts=4

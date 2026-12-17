@@ -278,5 +278,4 @@ class HTMLPurifier_DefinitionCache_Serializer extends HTMLPurifier_DefinitionCac
         return \false;
     }
 }
-\class_alias('Odigos\HTMLPurifier_DefinitionCache_Serializer', 'HTMLPurifier_DefinitionCache_Serializer', \false);
 // vim: et sw=4 sts=4

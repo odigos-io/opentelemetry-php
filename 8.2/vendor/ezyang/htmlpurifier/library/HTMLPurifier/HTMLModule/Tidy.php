@@ -202,5 +202,4 @@ class HTMLPurifier_HTMLModule_Tidy extends HTMLPurifier_HTMLModule
  * poorly written HTML.
  * @todo Figure out how to protect some of these methods/properties
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Tidy', 'HTMLPurifier_HTMLModule_Tidy', \false);
 // vim: et sw=4 sts=4

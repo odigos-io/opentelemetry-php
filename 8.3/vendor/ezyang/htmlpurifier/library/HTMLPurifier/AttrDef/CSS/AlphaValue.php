@@ -31,5 +31,4 @@ class HTMLPurifier_AttrDef_CSS_AlphaValue extends HTMLPurifier_AttrDef_CSS_Numbe
         return $result;
     }
 }
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_AlphaValue', 'HTMLPurifier_AttrDef_CSS_AlphaValue', \false);
 // vim: et sw=4 sts=4

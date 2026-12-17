@@ -826,5 +826,4 @@ class HTMLPurifier_Config
  *
  * @todo Reconsider some of the public member variables
  */
-\class_alias('Odigos\HTMLPurifier_Config', 'HTMLPurifier_Config', \false);
 // vim: et sw=4 sts=4

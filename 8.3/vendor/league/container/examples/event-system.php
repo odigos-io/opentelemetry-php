@@ -19,7 +19,6 @@ interface LoggerInterface
     public function log(string $message): void;
 }
 // Example interfaces and classes
-\class_alias('Odigos\LoggerInterface', 'LoggerInterface', \false);
 class Logger implements LoggerInterface
 {
     public function log(string $message): void
@@ -27,14 +26,12 @@ class Logger implements LoggerInterface
         echo "[LOG] {$message}\n";
     }
 }
-\class_alias('Odigos\Logger', 'Logger', \false);
 interface UserInterface
 {
     public function getName(): string;
     public function setLogger(LoggerInterface $logger): void;
     public function setCreatedAt(\DateTime $dateTime): void;
 }
-\class_alias('Odigos\UserInterface', 'UserInterface', \false);
 class User implements UserInterface
 {
     private LoggerInterface $logger;
@@ -59,7 +56,6 @@ class User implements UserInterface
         return $this->createdAt;
     }
 }
-\class_alias('Odigos\User', 'User', \false);
 class AdminUser extends User
 {
     private bool $isAdmin = \false;
@@ -72,7 +68,6 @@ class AdminUser extends User
         return $this->isAdmin;
     }
 }
-\class_alias('Odigos\AdminUser', 'AdminUser', \false);
 echo "=== League Container Event System Examples ===\n\n";
 // Create container
 $container = new Container();

@@ -347,5 +347,4 @@ class HTMLPurifier_Filter_ExtractStyleBlocks extends HTMLPurifier_Filter
  *      document--something purists would probably prefer. Just directly
  *      call HTMLPurifier_Filter_ExtractStyleBlocks->cleanCSS()
  */
-\class_alias('Odigos\HTMLPurifier_Filter_ExtractStyleBlocks', 'HTMLPurifier_Filter_ExtractStyleBlocks', \false);
 // vim: et sw=4 sts=4

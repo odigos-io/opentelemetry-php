@@ -105,5 +105,4 @@ class HTMLPurifier_URIFilter_Munge extends HTMLPurifier_URIFilter
         }
     }
 }
-\class_alias('Odigos\HTMLPurifier_URIFilter_Munge', 'HTMLPurifier_URIFilter_Munge', \false);
 // vim: et sw=4 sts=4

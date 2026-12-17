@@ -96,5 +96,4 @@ class HTMLPurifier_ChildDef_StrictBlockquote extends HTMLPurifier_ChildDef_Requi
 /**
  * Takes the contents of blockquote when in strict and reformats for validation.
  */
-\class_alias('Odigos\HTMLPurifier_ChildDef_StrictBlockquote', 'HTMLPurifier_ChildDef_StrictBlockquote', \false);
 // vim: et sw=4 sts=4

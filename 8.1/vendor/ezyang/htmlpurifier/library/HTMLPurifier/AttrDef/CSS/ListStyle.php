@@ -104,5 +104,4 @@ class HTMLPurifier_AttrDef_CSS_ListStyle extends HTMLPurifier_AttrDef
  * Validates shorthand CSS property list-style.
  * @warning Does not support url tokens that have internal spaces.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_ListStyle', 'HTMLPurifier_AttrDef_CSS_ListStyle', \false);
 // vim: et sw=4 sts=4

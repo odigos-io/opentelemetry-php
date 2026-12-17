@@ -63,5 +63,4 @@ class HTMLPurifier_AttrTransform_EnumToCSS extends HTMLPurifier_AttrTransform
  * Generic pre-transform that converts an attribute with a fixed number of
  * values (enumerated) to CSS.
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform_EnumToCSS', 'HTMLPurifier_AttrTransform_EnumToCSS', \false);
 // vim: et sw=4 sts=4

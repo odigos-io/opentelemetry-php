@@ -24,5 +24,4 @@ class HTMLPurifier_HTMLModule_SafeEmbed extends HTMLPurifier_HTMLModule
 /**
  * A "safe" embed module. See SafeObject. This is a proprietary element.
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_SafeEmbed', 'HTMLPurifier_HTMLModule_SafeEmbed', \false);
 // vim: et sw=4 sts=4

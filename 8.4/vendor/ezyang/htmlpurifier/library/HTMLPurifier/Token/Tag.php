@@ -66,5 +66,4 @@ abstract class HTMLPurifier_Token_Tag extends HTMLPurifier_Token
 /**
  * Abstract class of a tag token (start, end or empty), and its behavior.
  */
-\class_alias('Odigos\HTMLPurifier_Token_Tag', 'HTMLPurifier_Token_Tag', \false);
 // vim: et sw=4 sts=4

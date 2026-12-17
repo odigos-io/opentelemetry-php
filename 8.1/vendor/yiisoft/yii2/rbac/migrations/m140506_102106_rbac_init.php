@@ -95,4 +95,3 @@ class m140506_102106_rbac_init extends \Odigos\yii\db\Migration
  * @author Alexander Kochetov <creocoder@gmail.com>
  * @since 2.0
  */
-\class_alias('Odigos\m140506_102106_rbac_init', 'm140506_102106_rbac_init', \false);

@@ -229,5 +229,4 @@ class HTMLPurifier_ConfigSchema_Validator
  *       ever being necessary. We have them anyway, however, for
  *       redundancy.
  */
-\class_alias('Odigos\HTMLPurifier_ConfigSchema_Validator', 'HTMLPurifier_ConfigSchema_Validator', \false);
 // vim: et sw=4 sts=4

@@ -272,5 +272,4 @@ class HTMLPurifier_HTMLModule
  *       objects (include it anyway if that's the correspondence though).
  * @todo Consider making some member functions protected
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule', 'HTMLPurifier_HTMLModule', \false);
 // vim: et sw=4 sts=4

@@ -204,5 +204,4 @@ class HTMLPurifier_ElementDef
  * @warning If you add new properties to this class, you MUST update
  *          the mergeIn() method.
  */
-\class_alias('Odigos\HTMLPurifier_ElementDef', 'HTMLPurifier_ElementDef', \false);
 // vim: et sw=4 sts=4

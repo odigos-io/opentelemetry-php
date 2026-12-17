@@ -57,4 +57,3 @@ class HTMLPurifier_Node_Element extends HTMLPurifier_Node
 /**
  * Concrete element node class.
  */
-\class_alias('Odigos\HTMLPurifier_Node_Element', 'HTMLPurifier_Node_Element', \false);

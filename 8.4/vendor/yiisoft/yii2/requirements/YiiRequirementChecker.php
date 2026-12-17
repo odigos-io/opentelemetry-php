@@ -413,4 +413,3 @@ class YiiRequirementChecker
  * @author Paul Klimov <klimov.paul@gmail.com>
  * @since 2.0
  */
-\class_alias('Odigos\YiiRequirementChecker', 'YiiRequirementChecker', \false);

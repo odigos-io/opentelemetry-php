@@ -47,5 +47,4 @@ class HTMLPurifier_AttrTransform_TargetBlank extends HTMLPurifier_AttrTransform
  * only attached if Attr.TargetBlank is TRUE.  This works regardless
  * of whether or not Attr.AllowedFrameTargets
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform_TargetBlank', 'HTMLPurifier_AttrTransform_TargetBlank', \false);
 // vim: et sw=4 sts=4

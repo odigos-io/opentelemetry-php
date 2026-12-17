@@ -49,5 +49,4 @@ abstract class HTMLPurifier_ChildDef
 /**
  * Defines allowed child nodes and validates nodes against it.
  */
-\class_alias('Odigos\HTMLPurifier_ChildDef', 'HTMLPurifier_ChildDef', \false);
 // vim: et sw=4 sts=4

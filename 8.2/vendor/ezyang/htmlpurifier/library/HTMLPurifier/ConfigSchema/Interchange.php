@@ -46,5 +46,4 @@ class HTMLPurifier_ConfigSchema_Interchange
  * representation (HTMLPurifier_ConfigSchema) or HTML documentation. Members
  * are completely validated.
  */
-\class_alias('Odigos\HTMLPurifier_ConfigSchema_Interchange', 'HTMLPurifier_ConfigSchema_Interchange', \false);
 // vim: et sw=4 sts=4

@@ -14,5 +14,4 @@ if (\PHP_VERSION_ID < 80300) {
     class DateMalformedPeriodStringException extends \DateException
     {
     }
-    \class_alias('Odigos\DateMalformedPeriodStringException', 'DateMalformedPeriodStringException', \false);
 }

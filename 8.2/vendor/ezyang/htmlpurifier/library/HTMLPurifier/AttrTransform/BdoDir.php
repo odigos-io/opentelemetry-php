@@ -27,5 +27,4 @@ class HTMLPurifier_AttrTransform_BdoDir extends HTMLPurifier_AttrTransform
 /**
  * Post-transform that ensures that bdo tags have the dir attribute set.
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform_BdoDir', 'HTMLPurifier_AttrTransform_BdoDir', \false);
 // vim: et sw=4 sts=4

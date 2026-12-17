@@ -42,4 +42,3 @@ class HTMLPurifier_AttrTransform_TargetNoreferrer extends HTMLPurifier_AttrTrans
  * to do phishing.
  * This transform is controlled by %HTML.TargetNoreferrer.
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform_TargetNoreferrer', 'HTMLPurifier_AttrTransform_TargetNoreferrer', \false);

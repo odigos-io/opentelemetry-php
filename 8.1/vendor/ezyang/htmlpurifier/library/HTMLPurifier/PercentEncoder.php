@@ -119,5 +119,4 @@ class HTMLPurifier_PercentEncoder
  *      you use for normalize() SHOULD NOT be used for encode(), or
  *      vice-versa.
  */
-\class_alias('Odigos\HTMLPurifier_PercentEncoder', 'HTMLPurifier_PercentEncoder', \false);
 // vim: et sw=4 sts=4

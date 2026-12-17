@@ -40,5 +40,4 @@ class HTMLPurifier_AttrDef_CSS_Ratio extends HTMLPurifier_AttrDef
 /**
  * Validates a ratio as defined by the CSS spec.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_Ratio', 'HTMLPurifier_AttrDef_CSS_Ratio', \false);
 // vim: et sw=4 sts=4

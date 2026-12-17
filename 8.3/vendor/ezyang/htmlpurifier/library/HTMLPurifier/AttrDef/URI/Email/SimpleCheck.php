@@ -30,5 +30,4 @@ class HTMLPurifier_AttrDef_URI_Email_SimpleCheck extends HTMLPurifier_AttrDef_UR
  * Primitive email validation class based on the regexp found at
  * http://www.regular-expressions.info/email.html
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_URI_Email_SimpleCheck', 'HTMLPurifier_AttrDef_URI_Email_SimpleCheck', \false);
 // vim: et sw=4 sts=4

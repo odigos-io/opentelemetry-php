@@ -43,5 +43,4 @@ class HTMLPurifier_AttrDef_Clone extends HTMLPurifier_AttrDef
  * Dummy AttrDef that mimics another AttrDef, BUT it generates clones
  * with make.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_Clone', 'HTMLPurifier_AttrDef_Clone', \false);
 // vim: et sw=4 sts=4

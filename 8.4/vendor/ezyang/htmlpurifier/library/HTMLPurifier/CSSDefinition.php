@@ -213,5 +213,4 @@ class HTMLPurifier_CSSDefinition extends HTMLPurifier_Definition
  * Defines allowed CSS attributes and what their values are.
  * @see HTMLPurifier_HTMLDefinition
  */
-\class_alias('Odigos\HTMLPurifier_CSSDefinition', 'HTMLPurifier_CSSDefinition', \false);
 // vim: et sw=4 sts=4

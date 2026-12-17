@@ -256,5 +256,4 @@ class HTMLPurifier_Generator
  * @todo Make some of the more internal functions protected, and have
  *       unit tests work around that
  */
-\class_alias('Odigos\HTMLPurifier_Generator', 'HTMLPurifier_Generator', \false);
 // vim: et sw=4 sts=4

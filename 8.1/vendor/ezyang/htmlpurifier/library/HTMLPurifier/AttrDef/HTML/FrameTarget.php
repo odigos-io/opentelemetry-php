@@ -36,5 +36,4 @@ class HTMLPurifier_AttrDef_HTML_FrameTarget extends HTMLPurifier_AttrDef_Enum
 /**
  * Special-case enum attribute definition that lazy loads allowed frame targets
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_HTML_FrameTarget', 'HTMLPurifier_AttrDef_HTML_FrameTarget', \false);
 // vim: et sw=4 sts=4

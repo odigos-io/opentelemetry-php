@@ -57,5 +57,4 @@ class HTMLPurifier_AttrDef_HTML_MultiLength extends HTMLPurifier_AttrDef_HTML_Le
  * A multilength is either a integer (pixel count), a percentage, or
  * a relative number.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_HTML_MultiLength', 'HTMLPurifier_AttrDef_HTML_MultiLength', \false);
 // vim: et sw=4 sts=4

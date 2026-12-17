@@ -119,5 +119,4 @@ class HTMLPurifier_DoctypeRegistry
         return $doctype;
     }
 }
-\class_alias('Odigos\HTMLPurifier_DoctypeRegistry', 'HTMLPurifier_DoctypeRegistry', \false);
 // vim: et sw=4 sts=4

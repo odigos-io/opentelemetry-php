@@ -105,5 +105,4 @@ class HTMLPurifier_AttrDef_CSS_Background extends HTMLPurifier_AttrDef
  * Validates shorthand CSS property background.
  * @warning Does not support url tokens that have internal spaces.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_Background', 'HTMLPurifier_AttrDef_CSS_Background', \false);
 // vim: et sw=4 sts=4

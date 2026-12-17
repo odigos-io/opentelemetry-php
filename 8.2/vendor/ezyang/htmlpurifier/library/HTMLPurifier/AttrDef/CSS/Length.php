@@ -71,5 +71,4 @@ class HTMLPurifier_AttrDef_CSS_Length extends HTMLPurifier_AttrDef
 /**
  * Represents a Length as defined by CSS.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_Length', 'HTMLPurifier_AttrDef_CSS_Length', \false);
 // vim: et sw=4 sts=4

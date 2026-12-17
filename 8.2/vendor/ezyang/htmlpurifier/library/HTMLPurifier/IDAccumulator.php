@@ -57,5 +57,4 @@ class HTMLPurifier_IDAccumulator
  * @note The default constructor does not accept $config or $context objects:
  *       use must use the static build() factory method to perform initialization.
  */
-\class_alias('Odigos\HTMLPurifier_IDAccumulator', 'HTMLPurifier_IDAccumulator', \false);
 // vim: et sw=4 sts=4

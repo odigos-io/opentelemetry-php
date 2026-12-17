@@ -442,5 +442,4 @@ class HTMLPurifier_HTMLDefinition extends HTMLPurifier_Definition
  * @warning Directives that change this object's structure must be in
  *          the HTML or Attr namespace!
  */
-\class_alias('Odigos\HTMLPurifier_HTMLDefinition', 'HTMLPurifier_HTMLDefinition', \false);
 // vim: et sw=4 sts=4

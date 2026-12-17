@@ -73,5 +73,4 @@ class HTMLPurifier_URISchemeRegistry
 /**
  * Registry for retrieving specific URI scheme validator objects.
  */
-\class_alias('Odigos\HTMLPurifier_URISchemeRegistry', 'HTMLPurifier_URISchemeRegistry', \false);
 // vim: et sw=4 sts=4

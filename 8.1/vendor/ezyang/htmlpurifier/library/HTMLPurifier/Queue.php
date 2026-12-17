@@ -74,4 +74,3 @@ class HTMLPurifier_Queue
  * behaviour caused by repeatedly shuffling data from the input stack
  * to the output stack and back.
  */
-\class_alias('Odigos\HTMLPurifier_Queue', 'HTMLPurifier_Queue', \false);

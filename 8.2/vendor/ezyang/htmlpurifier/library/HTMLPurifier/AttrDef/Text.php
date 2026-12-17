@@ -21,5 +21,4 @@ class HTMLPurifier_AttrDef_Text extends HTMLPurifier_AttrDef
 /**
  * Validates arbitrary text according to the HTML spec.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_Text', 'HTMLPurifier_AttrDef_Text', \false);
 // vim: et sw=4 sts=4

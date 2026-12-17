@@ -51,5 +51,4 @@ class HTMLPurifier_AttrDef_HTML_Length extends HTMLPurifier_AttrDef_HTML_Pixels
  * This accepts integer pixels or percentages as lengths for certain
  * HTML attributes.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_HTML_Length', 'HTMLPurifier_AttrDef_HTML_Length', \false);
 // vim: et sw=4 sts=4

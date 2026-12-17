@@ -89,5 +89,4 @@ abstract class HTMLPurifier_URIScheme
 /**
  * Validator for the components of a URI for a specific scheme
  */
-\class_alias('Odigos\HTMLPurifier_URIScheme', 'HTMLPurifier_URIScheme', \false);
 // vim: et sw=4 sts=4

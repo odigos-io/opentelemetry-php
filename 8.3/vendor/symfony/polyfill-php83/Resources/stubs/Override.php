@@ -18,5 +18,4 @@ if (\PHP_VERSION_ID < 80300) {
         {
         }
     }
-    \class_alias('Odigos\Override', 'Override', \false);
 }

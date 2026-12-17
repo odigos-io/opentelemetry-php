@@ -403,5 +403,4 @@ class HTMLPurifier_Lexer_DOMLex extends HTMLPurifier_Lexer
  *          around, you may want to run Tidy on the resulting output or use
  *          HTMLPurifier_DirectLex
  */
-\class_alias('Odigos\HTMLPurifier_Lexer_DOMLex', 'HTMLPurifier_Lexer_DOMLex', \false);
 // vim: et sw=4 sts=4

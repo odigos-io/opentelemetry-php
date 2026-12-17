@@ -31,5 +31,4 @@ class HTMLPurifier_HTMLModule_Object extends HTMLPurifier_HTMLModule
  * @warning Users will commonly use <embed> to cater to legacy browsers: this
  *      module does not allow this sort of behavior
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Object', 'HTMLPurifier_HTMLModule_Object', \false);
 // vim: et sw=4 sts=4

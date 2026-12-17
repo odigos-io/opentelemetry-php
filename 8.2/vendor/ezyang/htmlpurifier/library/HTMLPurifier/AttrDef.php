@@ -141,5 +141,4 @@ abstract class HTMLPurifier_AttrDef
  * Besides defining (through code) what precisely makes the string valid,
  * subclasses are also responsible for cleaning the code if possible.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef', 'HTMLPurifier_AttrDef', \false);
 // vim: et sw=4 sts=4

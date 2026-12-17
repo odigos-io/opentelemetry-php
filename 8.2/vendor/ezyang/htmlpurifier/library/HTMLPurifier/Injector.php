@@ -275,5 +275,4 @@ abstract class HTMLPurifier_Injector
  * @todo Allow injectors to request a re-run on their output. This
  *       would help if an operation is recursive.
  */
-\class_alias('Odigos\HTMLPurifier_Injector', 'HTMLPurifier_Injector', \false);
 // vim: et sw=4 sts=4

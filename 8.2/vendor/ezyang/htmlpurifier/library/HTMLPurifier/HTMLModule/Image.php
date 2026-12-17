@@ -40,5 +40,4 @@ class HTMLPurifier_HTMLModule_Image extends HTMLPurifier_HTMLModule
  * @note There is specialized code for removing empty images in
  *       HTMLPurifier_Strategy_RemoveForeignElements
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Image', 'HTMLPurifier_HTMLModule_Image', \false);
 // vim: et sw=4 sts=4

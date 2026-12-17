@@ -180,5 +180,4 @@ class HTMLPurifier_Strategy_RemoveForeignElements extends HTMLPurifier_Strategy
  * tokens. If a token is not recognized but a TagTransform is defined for
  * that element, the element will be transformed accordingly.
  */
-\class_alias('Odigos\HTMLPurifier_Strategy_RemoveForeignElements', 'HTMLPurifier_Strategy_RemoveForeignElements', \false);
 // vim: et sw=4 sts=4

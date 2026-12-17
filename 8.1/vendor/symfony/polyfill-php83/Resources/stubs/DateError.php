@@ -14,5 +14,4 @@ if (\PHP_VERSION_ID < 80300) {
     class DateError extends \Error
     {
     }
-    \class_alias('Odigos\DateError', 'DateError', \false);
 }

@@ -179,3 +179,13 @@ if (file_exists($autoloadFilesPath)) {
 } else {
     echo "Warning: autoload_files.php not found\n";
 }
+
+// Resolve classes from the classmap only. Composer's PSR-4 prefixes still describe the original namespaces (`Nyholm\Psr7\` => vendor/nyholm/psr7/src), but the files they point at now declare `Odigos\Nyholm\Psr7\…`. When an application probes for its own copy of such a class (php-http/discovery does `class_exists('Nyholm\Psr7\Factory\Psr17Factory')`), the agent's autoloader would include the scoped file, which declares a different name, leave the probe unsatisfied, and fatal with "Cannot redeclare class" the next time the same file is probed (RUN-1933). The classmap above already contains every class declared under vendor/, so nothing relies on the PSR-4 fallback.
+$realContent = file_get_contents($realFile);
+$realContent = str_replace('        $loader->register(true);', "        \$loader->setClassMapAuthoritative(true);\n        \$loader->register(true);", $realContent, $count);
+if ($count !== 1) {
+    fwrite(STDERR, "Could not make the agent autoloader classmap-authoritative: autoload_real.php no longer contains the expected \$loader->register(true) call\n");
+    exit(1);
+}
+file_put_contents($realFile, $realContent);
+echo "Patched autoload_real.php: classmap-authoritative\n";

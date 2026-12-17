@@ -191,5 +191,4 @@ class HTMLPurifier_Language
  * Represents a language and defines localizable string formatting and
  * other functions, as well as the localized messages for HTML Purifier.
  */
-\class_alias('Odigos\HTMLPurifier_Language', 'HTMLPurifier_Language', \false);
 // vim: et sw=4 sts=4

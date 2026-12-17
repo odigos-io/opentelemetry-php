@@ -50,5 +50,4 @@ class HTMLPurifier_AttrTransform_Nofollow extends HTMLPurifier_AttrTransform
  * Adds rel="nofollow" to all outbound links.  This transform is
  * only attached if Attr.Nofollow is TRUE.
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform_Nofollow', 'HTMLPurifier_AttrTransform_Nofollow', \false);
 // vim: et sw=4 sts=4

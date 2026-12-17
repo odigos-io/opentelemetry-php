@@ -67,5 +67,4 @@ abstract class HTMLPurifier_AttrTransform
  * HTMLPurifier_AttrDef validation.  See HTMLPurifier_HTMLDefinition for
  * more details.
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform', 'HTMLPurifier_AttrTransform', \false);
 // vim: et sw=4 sts=4

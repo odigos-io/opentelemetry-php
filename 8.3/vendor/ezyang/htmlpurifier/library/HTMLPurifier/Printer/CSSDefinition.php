@@ -35,5 +35,4 @@ class HTMLPurifier_Printer_CSSDefinition extends HTMLPurifier_Printer
         return $ret;
     }
 }
-\class_alias('Odigos\HTMLPurifier_Printer_CSSDefinition', 'HTMLPurifier_Printer_CSSDefinition', \false);
 // vim: et sw=4 sts=4

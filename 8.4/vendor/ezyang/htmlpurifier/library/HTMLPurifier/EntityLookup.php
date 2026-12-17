@@ -47,5 +47,4 @@ class HTMLPurifier_EntityLookup
 /**
  * Object that provides entity lookup table from entity name to character
  */
-\class_alias('Odigos\HTMLPurifier_EntityLookup', 'HTMLPurifier_EntityLookup', \false);
 // vim: et sw=4 sts=4

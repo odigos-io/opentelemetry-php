@@ -51,5 +51,4 @@ class HTMLPurifier_StringHash extends \ArrayObject
  *     of PHP 5, you must not use the $hash[$key] syntax; if you do
  *     our version of offsetGet is never called.
  */
-\class_alias('Odigos\HTMLPurifier_StringHash', 'HTMLPurifier_StringHash', \false);
 // vim: et sw=4 sts=4

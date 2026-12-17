@@ -70,5 +70,4 @@ class HTMLPurifier_DefinitionCache_Null extends HTMLPurifier_DefinitionCache
 /**
  * Null cache object to use when no caching is on.
  */
-\class_alias('Odigos\HTMLPurifier_DefinitionCache_Null', 'HTMLPurifier_DefinitionCache_Null', \false);
 // vim: et sw=4 sts=4

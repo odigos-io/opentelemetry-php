@@ -44,5 +44,4 @@ class HTMLPurifier_HTMLModule_SafeScripting extends HTMLPurifier_HTMLModule
  * A "safe" script module. No inline JS is allowed, and pointed to JS
  * files must match whitelist.
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_SafeScripting', 'HTMLPurifier_HTMLModule_SafeScripting', \false);
 // vim: et sw=4 sts=4

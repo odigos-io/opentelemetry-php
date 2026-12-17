@@ -14,4 +14,3 @@ class HTMLPurifier_AttrDef_HTML_ContentEditable extends HTMLPurifier_AttrDef
         return $enum->validate($string, $config, $context);
     }
 }
-\class_alias('Odigos\HTMLPurifier_AttrDef_HTML_ContentEditable', 'HTMLPurifier_AttrDef_HTML_ContentEditable', \false);

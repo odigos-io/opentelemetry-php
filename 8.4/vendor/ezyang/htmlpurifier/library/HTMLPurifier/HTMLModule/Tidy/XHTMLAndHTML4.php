@@ -86,5 +86,4 @@ class HTMLPurifier_HTMLModule_Tidy_XHTMLAndHTML4 extends HTMLPurifier_HTMLModule
         return $r;
     }
 }
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Tidy_XHTMLAndHTML4', 'HTMLPurifier_HTMLModule_Tidy_XHTMLAndHTML4', \false);
 // vim: et sw=4 sts=4

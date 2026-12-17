@@ -62,5 +62,4 @@ class HTMLPurifier_AttrDef_HTML_LinkTypes extends HTMLPurifier_AttrDef
  *       values.
  * @note Assumes link types are ASCII text
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_HTML_LinkTypes', 'HTMLPurifier_AttrDef_HTML_LinkTypes', \false);
 // vim: et sw=4 sts=4

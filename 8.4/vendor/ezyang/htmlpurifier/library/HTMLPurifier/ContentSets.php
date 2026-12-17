@@ -151,5 +151,4 @@ class HTMLPurifier_ContentSets
 /**
  * @todo Unit test
  */
-\class_alias('Odigos\HTMLPurifier_ContentSets', 'HTMLPurifier_ContentSets', \false);
 // vim: et sw=4 sts=4

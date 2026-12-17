@@ -30,5 +30,4 @@ class HTMLPurifier_AttrDef_CSS_Ident extends HTMLPurifier_AttrDef
 /**
  * Validates based on {ident} CSS grammar production
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_Ident', 'HTMLPurifier_AttrDef_CSS_Ident', \false);
 // vim: et sw=4 sts=4

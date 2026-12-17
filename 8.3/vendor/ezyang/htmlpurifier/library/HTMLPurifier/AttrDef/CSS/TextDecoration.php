@@ -41,5 +41,4 @@ class HTMLPurifier_AttrDef_CSS_TextDecoration extends HTMLPurifier_AttrDef
  * @note This class could be generalized into a version that acts sort of
  *       like Enum except you can compound the allowed values.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_TextDecoration', 'HTMLPurifier_AttrDef_CSS_TextDecoration', \false);
 // vim: et sw=4 sts=4

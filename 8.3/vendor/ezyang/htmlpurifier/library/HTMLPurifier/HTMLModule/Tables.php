@@ -42,5 +42,4 @@ class HTMLPurifier_HTMLModule_Tables extends HTMLPurifier_HTMLModule
 /**
  * XHTML 1.1 Tables Module, fully defines accessible table elements.
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Tables', 'HTMLPurifier_HTMLModule_Tables', \false);
 // vim: et sw=4 sts=4

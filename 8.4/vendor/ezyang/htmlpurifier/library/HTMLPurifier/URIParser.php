@@ -60,5 +60,4 @@ class HTMLPurifier_URIParser
  * Parses a URI into the components and fragment identifier as specified
  * by RFC 3986.
  */
-\class_alias('Odigos\HTMLPurifier_URIParser', 'HTMLPurifier_URIParser', \false);
 // vim: et sw=4 sts=4

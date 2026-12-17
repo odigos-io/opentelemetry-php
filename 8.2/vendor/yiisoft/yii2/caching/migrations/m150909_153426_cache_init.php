@@ -60,4 +60,3 @@ class m150909_153426_cache_init extends Migration
  * @author Misbahul D Munir <misbahuldmunir@gmail.com>
  * @since 2.0.7
  */
-\class_alias('Odigos\m150909_153426_cache_init', 'm150909_153426_cache_init', \false);

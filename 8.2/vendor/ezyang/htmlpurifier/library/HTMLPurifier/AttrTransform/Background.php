@@ -27,5 +27,4 @@ class HTMLPurifier_AttrTransform_Background extends HTMLPurifier_AttrTransform
 /**
  * Pre-transform that changes proprietary background attribute to CSS.
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform_Background', 'HTMLPurifier_AttrTransform_Background', \false);
 // vim: et sw=4 sts=4

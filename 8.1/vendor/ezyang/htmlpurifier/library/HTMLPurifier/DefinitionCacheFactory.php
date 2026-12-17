@@ -99,5 +99,4 @@ class HTMLPurifier_DefinitionCacheFactory
 /**
  * Responsible for creating definition caches.
  */
-\class_alias('Odigos\HTMLPurifier_DefinitionCacheFactory', 'HTMLPurifier_DefinitionCacheFactory', \false);
 // vim: et sw=4 sts=4

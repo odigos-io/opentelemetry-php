@@ -129,5 +129,4 @@ class HTMLPurifier_AttrDef_URI_Host extends HTMLPurifier_AttrDef
 /**
  * Validates a host according to the IPv4, IPv6 and DNS (future) specifications.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_URI_Host', 'HTMLPurifier_AttrDef_URI_Host', \false);
 // vim: et sw=4 sts=4

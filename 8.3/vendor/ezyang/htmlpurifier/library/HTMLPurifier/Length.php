@@ -147,5 +147,4 @@ class HTMLPurifier_Length
  * Represents a measurable length, with a string numeric magnitude
  * and a unit. This object is immutable.
  */
-\class_alias('Odigos\HTMLPurifier_Length', 'HTMLPurifier_Length', \false);
 // vim: et sw=4 sts=4

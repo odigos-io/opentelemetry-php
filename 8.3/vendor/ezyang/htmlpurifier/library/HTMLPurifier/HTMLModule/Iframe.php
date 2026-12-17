@@ -41,5 +41,4 @@ class HTMLPurifier_HTMLModule_Iframe extends HTMLPurifier_HTMLModule
  * whitelisting mechanism is specified.  Currently, the only
  * such mechanism is %URL.SafeIframeRegexp
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Iframe', 'HTMLPurifier_HTMLModule_Iframe', \false);
 // vim: et sw=4 sts=4

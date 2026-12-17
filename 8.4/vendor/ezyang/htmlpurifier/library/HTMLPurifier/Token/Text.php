@@ -55,5 +55,4 @@ class HTMLPurifier_Token_Text extends HTMLPurifier_Token
  * does have a "tag name" called #PCDATA, which is how the DTD represents it
  * in permissible child nodes.
  */
-\class_alias('Odigos\HTMLPurifier_Token_Text', 'HTMLPurifier_Token_Text', \false);
 // vim: et sw=4 sts=4

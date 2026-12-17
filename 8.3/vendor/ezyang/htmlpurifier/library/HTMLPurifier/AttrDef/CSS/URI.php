@@ -75,5 +75,4 @@ class HTMLPurifier_AttrDef_CSS_URI extends HTMLPurifier_AttrDef_URI
  *          the separator, you cannot put a literal semicolon in
  *          in the URI. Try percent encoding it, in that case.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_URI', 'HTMLPurifier_AttrDef_CSS_URI', \false);
 // vim: et sw=4 sts=4

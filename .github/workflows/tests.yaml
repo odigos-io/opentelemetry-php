@@ -75,7 +75,7 @@ jobs:
       - name: Install test application
         run: |
           docker run --rm -v "$(pwd)/tests/no-intl":/app -w /app composer:2 sh -c \
-            'composer config platform.php ${{ matrix.php-version }}.0 && composer install --no-interaction --no-progress'
+            'composer config platform.php ${{ matrix.php-version }}.0 && composer install --no-interaction --no-progress && { [ "${{ matrix.php-version }}" = 8.1 ] || composer require --no-interaction --no-progress openai-php/client; }'
 
       - name: Check agent on PHP without ext-intl
         run: |

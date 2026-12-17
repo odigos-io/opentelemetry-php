@@ -22,5 +22,4 @@ class HTMLPurifier_URIFilter_DisableExternalResources extends HTMLPurifier_URIFi
         return parent::filter($uri, $config, $context);
     }
 }
-\class_alias('Odigos\HTMLPurifier_URIFilter_DisableExternalResources', 'HTMLPurifier_URIFilter_DisableExternalResources', \false);
 // vim: et sw=4 sts=4

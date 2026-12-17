@@ -563,5 +563,4 @@ class HTMLPurifier_Encoder
  * A UTF-8 specific character encoder that handles cleaning and transforming.
  * @note All functions in this class should be static.
  */
-\class_alias('Odigos\HTMLPurifier_Encoder', 'HTMLPurifier_Encoder', \false);
 // vim: et sw=4 sts=4

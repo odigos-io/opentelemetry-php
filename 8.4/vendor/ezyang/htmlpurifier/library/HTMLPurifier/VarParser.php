@@ -171,5 +171,4 @@ class HTMLPurifier_VarParser
  * Parses string representations into their corresponding native PHP
  * variable type. The base implementation does a simple type-check.
  */
-\class_alias('Odigos\HTMLPurifier_VarParser', 'HTMLPurifier_VarParser', \false);
 // vim: et sw=4 sts=4

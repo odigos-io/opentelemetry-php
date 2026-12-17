@@ -29,7 +29,6 @@ if (\PHP_VERSION_ID < 80100) {
             return [self::HalfAwayFromZero, self::HalfTowardsZero, self::HalfEven, self::HalfOdd, self::TowardsZero, self::AwayFromZero, self::NegativeInfinity, self::PositiveInfinity];
         }
     }
-    \class_alias('Odigos\RoundingMode', 'RoundingMode', \false);
 } elseif (\PHP_VERSION_ID < 80400) {
     require \dirname(__DIR__) . '/RoundingMode.php';
 }

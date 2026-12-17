@@ -46,5 +46,4 @@ class HTMLPurifier_AttrTransform_NameSync extends HTMLPurifier_AttrTransform
  * it is present with an equivalent id attribute, it is passed through;
  * otherwise validation is performed.
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform_NameSync', 'HTMLPurifier_AttrTransform_NameSync', \false);
 // vim: et sw=4 sts=4

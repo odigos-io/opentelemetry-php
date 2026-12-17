@@ -44,5 +44,4 @@ class HTMLPurifier_AttrDef_URI_IPv4 extends HTMLPurifier_AttrDef
  * Validates an IPv4 address
  * @author Feyd @ forums.devnetwork.net (public domain)
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_URI_IPv4', 'HTMLPurifier_AttrDef_URI_IPv4', \false);
 // vim: et sw=4 sts=4

@@ -128,5 +128,4 @@ class HTMLPurifier_AttrDef_CSS extends HTMLPurifier_AttrDef
  *       but would make these components a lot more viable for a CSS
  *       filtering solution.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS', 'HTMLPurifier_AttrDef_CSS', \false);
 // vim: et sw=4 sts=4

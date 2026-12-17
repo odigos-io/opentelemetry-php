@@ -64,5 +64,4 @@ class HTMLPurifier_AttrDef_HTML_Nmtokens extends HTMLPurifier_AttrDef
 /**
  * Validates contents based on NMTOKENS attribute type.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_HTML_Nmtokens', 'HTMLPurifier_AttrDef_HTML_Nmtokens', \false);
 // vim: et sw=4 sts=4

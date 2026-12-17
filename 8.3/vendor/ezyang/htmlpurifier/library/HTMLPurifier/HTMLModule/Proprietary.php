@@ -24,5 +24,4 @@ class HTMLPurifier_HTMLModule_Proprietary extends HTMLPurifier_HTMLModule
  * Module defines proprietary tags and attributes in HTML.
  * @warning If this module is enabled, standards-compliance is off!
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Proprietary', 'HTMLPurifier_HTMLModule_Proprietary', \false);
 // vim: et sw=4 sts=4

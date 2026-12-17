@@ -174,5 +174,4 @@ class HTMLPurifier_AttrDef_CSS_BackgroundPosition extends HTMLPurifier_AttrDef
 /**
  * Validates the value of background-position.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_BackgroundPosition', 'HTMLPurifier_AttrDef_CSS_BackgroundPosition', \false);
 // vim: et sw=4 sts=4

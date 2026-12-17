@@ -61,4 +61,3 @@ class m170907_052038_rbac_add_index_on_auth_assignment_user_id extends Migration
  * @author Ivan Buttinoni <ivan.buttinoni@cibi.it>
  * @since 2.0.13
  */
-\class_alias('Odigos\m170907_052038_rbac_add_index_on_auth_assignment_user_id', 'm170907_052038_rbac_add_index_on_auth_assignment_user_id', \false);

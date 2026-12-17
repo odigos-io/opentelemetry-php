@@ -277,5 +277,4 @@ class HTMLPurifier_UnitConverter
  * Class for converting between different unit-lengths as specified by
  * CSS.
  */
-\class_alias('Odigos\HTMLPurifier_UnitConverter', 'HTMLPurifier_UnitConverter', \false);
 // vim: et sw=4 sts=4

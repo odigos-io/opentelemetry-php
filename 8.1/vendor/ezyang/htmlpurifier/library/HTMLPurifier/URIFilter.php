@@ -92,5 +92,4 @@ abstract class HTMLPurifier_URIFilter
  *          you check that it exists. This allows filters to convert
  *          proprietary URI schemes into regular ones.
  */
-\class_alias('Odigos\HTMLPurifier_URIFilter', 'HTMLPurifier_URIFilter', \false);
 // vim: et sw=4 sts=4

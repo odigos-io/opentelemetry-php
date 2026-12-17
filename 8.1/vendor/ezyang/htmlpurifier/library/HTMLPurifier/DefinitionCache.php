@@ -121,5 +121,4 @@ abstract class HTMLPurifier_DefinitionCache
  *       via a configuration directive
  * @todo Implement memcached
  */
-\class_alias('Odigos\HTMLPurifier_DefinitionCache', 'HTMLPurifier_DefinitionCache', \false);
 // vim: et sw=4 sts=4

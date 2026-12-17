@@ -26,5 +26,4 @@ class HTMLPurifier_HTMLModule_Target extends HTMLPurifier_HTMLModule
 /**
  * XHTML 1.1 Target Module, defines target attribute in link elements.
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Target', 'HTMLPurifier_HTMLModule_Target', \false);
 // vim: et sw=4 sts=4

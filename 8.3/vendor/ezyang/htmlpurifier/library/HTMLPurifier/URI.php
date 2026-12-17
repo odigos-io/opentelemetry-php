@@ -298,5 +298,4 @@ class HTMLPurifier_URI
  *      to decode it first. The URI may not necessarily be well-formed until
  *      validate() is called.
  */
-\class_alias('Odigos\HTMLPurifier_URI', 'HTMLPurifier_URI', \false);
 // vim: et sw=4 sts=4

@@ -48,5 +48,4 @@ class HTMLPurifier_HTMLModule_Presentation extends HTMLPurifier_HTMLModule
  *       We have chosen not to heed this distinction, as content_sets
  *       provides satisfactory disambiguation.
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Presentation', 'HTMLPurifier_HTMLModule_Presentation', \false);
 // vim: et sw=4 sts=4

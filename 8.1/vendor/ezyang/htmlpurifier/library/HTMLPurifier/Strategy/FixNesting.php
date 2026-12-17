@@ -198,5 +198,4 @@ class HTMLPurifier_Strategy_FixNesting extends HTMLPurifier_Strategy
  * @todo Enable nodes to be bubbled out of the structure.  This is
  *       easier with our new algorithm.
  */
-\class_alias('Odigos\HTMLPurifier_Strategy_FixNesting', 'HTMLPurifier_Strategy_FixNesting', \false);
 // vim: et sw=4 sts=4

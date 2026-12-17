@@ -85,11 +85,16 @@ return [
             return $content;
         },
 
-        // PHP-Scoper generates self-referencing class_alias() calls when a global-scope class has the same name as an excluded namespace (e.g. class OpenAI in global ns vs excluded OpenAI\ namespace).
-        // A self-alias is always an error at runtime, so strip them.
+        // PHP-Scoper keeps every global-namespace class reachable under its original global name by appending
+        // `\class_alias('Odigos\Foo', 'Foo', \false);` to the file that declares it (HTMLPurifier*, OpenAI, the Symfony polyfill
+        // stubs for PHP core classes, …). The agent is auto-prepended, so those aliases exist before the application's own copy of
+        // the library declares the class, and PHP fatals with "Cannot redeclare class" (RUN-1933). The bundled code only uses the
+        // Odigos\ names (and PHP's own classes by their global name), so drop every alias whose target is in the global namespace.
+        // This also covers the self-referencing alias scoper emits for a global class named like an excluded namespace (OpenAI vs OpenAI\).
+        // Aliases between two namespaced names (CakePHP's deprecated class names) are not matched and stay.
         static function (string $filePath, string $prefix, string $content): string {
             return preg_replace(
-                '/^\\\\class_alias\(\'([^\']+)\',\s*\'\\1\',\s*\\\\false\);\s*$/m',
+                '/^[ \t]*\\\\class_alias\(\'[^\']+\',\s*\'[^\'\\\\]+\',\s*\\\\false\);[ \t]*\R/m',
                 '',
                 $content
             ) ?? $content;

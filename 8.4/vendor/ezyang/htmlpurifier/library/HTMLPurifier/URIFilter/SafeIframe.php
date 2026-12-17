@@ -69,5 +69,4 @@ class HTMLPurifier_URIFilter_SafeIframe extends HTMLPurifier_URIFilter
  * @warning This filter is *critical* for ensuring that %HTML.SafeIframe
  * works safely.
  */
-\class_alias('Odigos\HTMLPurifier_URIFilter_SafeIframe', 'HTMLPurifier_URIFilter_SafeIframe', \false);
 // vim: et sw=4 sts=4

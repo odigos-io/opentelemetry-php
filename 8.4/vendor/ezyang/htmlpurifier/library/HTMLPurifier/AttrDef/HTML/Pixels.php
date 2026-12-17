@@ -70,5 +70,4 @@ class HTMLPurifier_AttrDef_HTML_Pixels extends HTMLPurifier_AttrDef
 /**
  * Validates an integer representation of pixels according to the HTML spec.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_HTML_Pixels', 'HTMLPurifier_AttrDef_HTML_Pixels', \false);
 // vim: et sw=4 sts=4

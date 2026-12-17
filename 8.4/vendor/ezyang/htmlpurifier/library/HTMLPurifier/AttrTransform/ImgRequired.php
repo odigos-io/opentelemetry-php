@@ -49,5 +49,4 @@ class HTMLPurifier_AttrTransform_ImgRequired extends HTMLPurifier_AttrTransform
  * because of a missing alt tag. This needs to be registered as both
  * a pre and post attribute transform.
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform_ImgRequired', 'HTMLPurifier_AttrTransform_ImgRequired', \false);
 // vim: et sw=4 sts=4

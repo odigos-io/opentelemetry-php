@@ -43,5 +43,4 @@ class HTMLPurifier_URIScheme_file extends HTMLPurifier_URIScheme
 /**
  * Validates file as defined by RFC 1630 and RFC 1738.
  */
-\class_alias('Odigos\HTMLPurifier_URIScheme_file', 'HTMLPurifier_URIScheme_file', \false);
 // vim: et sw=4 sts=4

@@ -35,5 +35,4 @@ class HTMLPurifier_ConfigSchema_Builder_ConfigSchema
  * Converts HTMLPurifier_ConfigSchema_Interchange to our runtime
  * representation used to perform checks on user configuration.
  */
-\class_alias('Odigos\HTMLPurifier_ConfigSchema_Builder_ConfigSchema', 'HTMLPurifier_ConfigSchema_Builder_ConfigSchema', \false);
 // vim: et sw=4 sts=4

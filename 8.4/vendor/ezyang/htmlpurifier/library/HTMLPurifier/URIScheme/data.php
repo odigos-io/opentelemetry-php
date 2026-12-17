@@ -139,4 +139,3 @@ class HTMLPurifier_URIScheme_data extends HTMLPurifier_URIScheme
 /**
  * Implements data: URI for base64 encoded images supported by GD.
  */
-\class_alias('Odigos\HTMLPurifier_URIScheme_data', 'HTMLPurifier_URIScheme_data', \false);

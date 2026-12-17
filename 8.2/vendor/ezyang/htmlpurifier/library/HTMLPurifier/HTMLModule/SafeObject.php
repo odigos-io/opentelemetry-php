@@ -43,5 +43,4 @@ class HTMLPurifier_HTMLModule_SafeObject extends HTMLPurifier_HTMLModule
  * (maybe other types too, but only Flash is supported as of right now).
  * Highly experimental.
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_SafeObject', 'HTMLPurifier_HTMLModule_SafeObject', \false);
 // vim: et sw=4 sts=4

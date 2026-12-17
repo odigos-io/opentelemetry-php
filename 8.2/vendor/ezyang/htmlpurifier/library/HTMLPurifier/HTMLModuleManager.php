@@ -389,5 +389,4 @@ class HTMLPurifier_HTMLModuleManager
         return $def;
     }
 }
-\class_alias('Odigos\HTMLPurifier_HTMLModuleManager', 'HTMLPurifier_HTMLModuleManager', \false);
 // vim: et sw=4 sts=4

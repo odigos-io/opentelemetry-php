@@ -23,5 +23,4 @@ class HTMLPurifier_HTMLModule_Name extends HTMLPurifier_HTMLModule
         }
     }
 }
-\class_alias('Odigos\HTMLPurifier_HTMLModule_Name', 'HTMLPurifier_HTMLModule_Name', \false);
 // vim: et sw=4 sts=4

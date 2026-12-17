@@ -48,5 +48,4 @@ class HTMLPurifier_AttrDef_HTML_Color extends HTMLPurifier_AttrDef
 /**
  * Validates a color according to the HTML spec.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_HTML_Color', 'HTMLPurifier_AttrDef_HTML_Color', \false);
 // vim: et sw=4 sts=4

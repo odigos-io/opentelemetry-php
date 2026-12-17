@@ -28,5 +28,4 @@ class HTMLPurifier_AttrTransform_SafeObject extends HTMLPurifier_AttrTransform
 /**
  * Writes default type for all objects. Currently only supports flash.
  */
-\class_alias('Odigos\HTMLPurifier_AttrTransform_SafeObject', 'HTMLPurifier_AttrTransform_SafeObject', \false);
 // vim: et sw=4 sts=4

@@ -91,5 +91,4 @@ class HTMLPurifier_Bootstrap
  * @note
  *      This class may be used without any other files from HTML Purifier.
  */
-\class_alias('Odigos\HTMLPurifier_Bootstrap', 'HTMLPurifier_Bootstrap', \false);
 // vim: et sw=4 sts=4

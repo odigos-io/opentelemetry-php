@@ -233,5 +233,4 @@ class HTMLPurifier_ChildDef_Table extends HTMLPurifier_ChildDef
  * mode, and we *must* wrap any stray tr segments with a tbody. But if
  * we don't run into any of them, just have tr tags is OK.
  */
-\class_alias('Odigos\HTMLPurifier_ChildDef_Table', 'HTMLPurifier_ChildDef_Table', \false);
 // vim: et sw=4 sts=4

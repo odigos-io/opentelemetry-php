@@ -129,5 +129,4 @@ class HTMLPurifier_VarParser_Flexible extends HTMLPurifier_VarParser
  * users. This may not be able to represent all possible data inputs,
  * however.
  */
-\class_alias('Odigos\HTMLPurifier_VarParser_Flexible', 'HTMLPurifier_VarParser_Flexible', \false);
 // vim: et sw=4 sts=4

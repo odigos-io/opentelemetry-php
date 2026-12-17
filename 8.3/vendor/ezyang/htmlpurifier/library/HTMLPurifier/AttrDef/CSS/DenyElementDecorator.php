@@ -43,5 +43,4 @@ class HTMLPurifier_AttrDef_CSS_DenyElementDecorator extends HTMLPurifier_AttrDef
 /**
  * Decorator which enables CSS properties to be disabled for specific elements.
  */
-\class_alias('Odigos\HTMLPurifier_AttrDef_CSS_DenyElementDecorator', 'HTMLPurifier_AttrDef_CSS_DenyElementDecorator', \false);
 // vim: et sw=4 sts=4

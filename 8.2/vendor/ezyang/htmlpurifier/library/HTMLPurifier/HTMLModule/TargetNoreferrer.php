@@ -25,4 +25,3 @@ class HTMLPurifier_HTMLModule_TargetNoreferrer extends HTMLPurifier_HTMLModule
  * Module adds the target-based noreferrer attribute transformation to a tags.  It
  * is enabled by HTML.TargetNoreferrer
  */
-\class_alias('Odigos\HTMLPurifier_HTMLModule_TargetNoreferrer', 'HTMLPurifier_HTMLModule_TargetNoreferrer', \false);

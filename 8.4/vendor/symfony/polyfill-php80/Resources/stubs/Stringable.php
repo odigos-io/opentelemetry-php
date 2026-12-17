@@ -18,5 +18,4 @@ if (\PHP_VERSION_ID < 80000) {
          */
         public function __toString();
     }
-    \class_alias('Odigos\Stringable', 'Stringable', \false);
 }

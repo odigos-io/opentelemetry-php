@@ -88,5 +88,4 @@ class HTMLPurifier_AttrTypes
 /**
  * Provides lookup array of attribute types to HTMLPurifier_AttrDef objects
  */
-\class_alias('Odigos\HTMLPurifier_AttrTypes', 'HTMLPurifier_AttrTypes', \false);
 // vim: et sw=4 sts=4

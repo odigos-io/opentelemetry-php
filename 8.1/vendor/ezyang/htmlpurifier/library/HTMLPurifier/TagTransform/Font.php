@@ -100,5 +100,4 @@ class HTMLPurifier_TagTransform_Font extends HTMLPurifier_TagTransform
  *          TagTransform operates before well-formedness is enforced, so
  *          the "active formatting elements" algorithm doesn't get applied.
  */
-\class_alias('Odigos\HTMLPurifier_TagTransform_Font', 'HTMLPurifier_TagTransform_Font', \false);
 // vim: et sw=4 sts=4

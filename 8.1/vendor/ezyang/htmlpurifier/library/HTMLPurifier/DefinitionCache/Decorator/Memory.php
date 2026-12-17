@@ -82,5 +82,4 @@ class HTMLPurifier_DefinitionCache_Decorator_Memory extends HTMLPurifier_Definit
  * to PHP's memory; good for unit tests or circumstances where
  * there are lots of configuration objects floating around.
  */
-\class_alias('Odigos\HTMLPurifier_DefinitionCache_Decorator_Memory', 'HTMLPurifier_DefinitionCache_Decorator_Memory', \false);
 // vim: et sw=4 sts=4
