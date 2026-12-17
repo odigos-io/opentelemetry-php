@@ -70,9 +70,9 @@ class Markdown
         $bladeCompiler = $this->view->getEngineResolver()->resolve('blade')->getCompiler();
         $contents = $bladeCompiler->usingEchoFormat('new \Illuminate\Support\EncodedHtmlString(%s)', function () use ($view, $data) {
             if (static::$withSecuredEncoding === \true) {
-                EncodedHtmlString::encodeUsing(function ($value) {
-                    $replacements = ['[' => '\[', '<' => '&lt;', '>' => '&gt;'];
-                    return str_replace(array_keys($replacements), array_values($replacements), $value);
+                EncodedHtmlString::encodeUsing(function ($value, $doubleEncode) {
+                    $replacements = ['\\' => '\\\\', '[' => '\[', ']' => '\]'];
+                    return strtr(EncodedHtmlString::convert($value, doubleEncode: $doubleEncode), $replacements);
                 });
             }
             try {
@@ -87,7 +87,8 @@ class Markdown
         } else {
             $theme = str_contains($this->theme, '::') ? $this->theme : 'mail::themes.' . $this->theme;
         }
-        return new HtmlString(($inliner ?: new CssToInlineStyles())->convert(str_replace('\[', '[', $contents), $this->view->make($theme, $data)->render()));
+        $contents = static::$withSecuredEncoding === \true ? strtr($contents, ['\\\\' => '\\', '\[' => '[', '\]' => ']']) : str_replace('\[', '[', $contents);
+        return new HtmlString(($inliner ?: new CssToInlineStyles())->convert($contents, $this->view->make($theme, $data)->render()));
     }
     /**
      * Render the Markdown template into text.
@@ -116,8 +117,8 @@ class Markdown
         }
         if (static::$withSecuredEncoding === \true || $encoded === \true) {
             EncodedHtmlString::encodeUsing(function ($value) {
-                $replacements = ['[' => '\[', '<' => '\<'];
-                $html = str_replace(array_keys($replacements), array_values($replacements), $value);
+                $replacements = ['\\' => '\\\\', '[' => '\[', '<' => '\<'];
+                $html = strtr($value, $replacements);
                 return static::converter(['html_input' => 'escape'])->convert($html)->getContent();
             });
         }

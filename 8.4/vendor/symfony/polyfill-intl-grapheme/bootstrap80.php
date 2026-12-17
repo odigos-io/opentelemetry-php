@@ -32,17 +32,17 @@ if (!\function_exists('Odigos\grapheme_strrev')) {
 if (\extension_loaded('intl')) {
     return;
 }
-if (!\defined('GRAPHEME_EXTR_COUNT')) {
-    \define('GRAPHEME_EXTR_COUNT', 0);
+if (!\defined('Odigos\\GRAPHEME_EXTR_COUNT')) {
+    \define('Odigos\\GRAPHEME_EXTR_COUNT', 0);
 }
-if (!\defined('GRAPHEME_EXTR_MAXBYTES')) {
-    \define('GRAPHEME_EXTR_MAXBYTES', 1);
+if (!\defined('Odigos\\GRAPHEME_EXTR_MAXBYTES')) {
+    \define('Odigos\\GRAPHEME_EXTR_MAXBYTES', 1);
 }
-if (!\defined('GRAPHEME_EXTR_MAXCHARS')) {
-    \define('GRAPHEME_EXTR_MAXCHARS', 2);
+if (!\defined('Odigos\\GRAPHEME_EXTR_MAXCHARS')) {
+    \define('Odigos\\GRAPHEME_EXTR_MAXCHARS', 2);
 }
 if (!\function_exists('grapheme_extract') && !\function_exists('Odigos\grapheme_extract')) {
-    function grapheme_extract(?string $haystack, ?int $size, ?int $type = \GRAPHEME_EXTR_COUNT, ?int $offset = 0, &$next = null): string|false
+    function grapheme_extract(?string $haystack, ?int $size, ?int $type = \Odigos\GRAPHEME_EXTR_COUNT, ?int $offset = 0, &$next = null): string|false
     {
         return p\Grapheme::grapheme_extract((string) $haystack, (int) $size, (int) $type, (int) $offset, $next);
     }

@@ -140,7 +140,7 @@ class PluginConfig
      */
     protected static function getPackageNameFromPath(string $path): string
     {
-        $jsonPath = $path . DS . 'composer.json';
+        $jsonPath = $path . \Odigos\DS . 'composer.json';
         if (!file_exists($jsonPath)) {
             throw new CakeException(sprintf('composer.json does not exist in %s', $jsonPath));
         }

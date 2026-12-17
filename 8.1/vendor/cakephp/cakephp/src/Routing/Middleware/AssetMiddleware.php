@@ -142,6 +142,6 @@ class AssetMiddleware implements MiddlewareInterface
             throw new CakeException(sprintf('Invalid cache time value `%s`', $this->cacheTime));
         }
         $maxAge = $expire - time();
-        return $response->withHeader('Content-Type', $contentType)->withHeader('Cache-Control', 'public,max-age=' . $maxAge)->withHeader('Date', gmdate(CAKE_DATE_RFC7231, time()))->withHeader('Last-Modified', gmdate(CAKE_DATE_RFC7231, $modified))->withHeader('Expires', gmdate(CAKE_DATE_RFC7231, $expire));
+        return $response->withHeader('Content-Type', $contentType)->withHeader('Cache-Control', 'public,max-age=' . $maxAge)->withHeader('Date', gmdate(\Odigos\CAKE_DATE_RFC7231, time()))->withHeader('Last-Modified', gmdate(\Odigos\CAKE_DATE_RFC7231, $modified))->withHeader('Expires', gmdate(\Odigos\CAKE_DATE_RFC7231, $expire));
     }
 }

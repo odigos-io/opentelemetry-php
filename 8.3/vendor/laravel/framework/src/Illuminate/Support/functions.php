@@ -40,7 +40,7 @@ if (!function_exists('Odigos\Illuminate\Support\artisan_binary')) {
      */
     function artisan_binary(): string
     {
-        return defined('ARTISAN_BINARY') ? ARTISAN_BINARY : 'artisan';
+        return defined('Odigos\\ARTISAN_BINARY') ? \Odigos\ARTISAN_BINARY : 'artisan';
     }
 }
 // Time functions...

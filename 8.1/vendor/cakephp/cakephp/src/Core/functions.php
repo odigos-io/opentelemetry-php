@@ -18,14 +18,14 @@ namespace Odigos\Cake\Core;
 
 use JsonException;
 use Stringable;
-if (!defined('DS')) {
+if (!defined('Odigos\\DS')) {
     /**
      * Defines DS as short form of DIRECTORY_SEPARATOR.
      */
-    define('DS', \DIRECTORY_SEPARATOR);
+    define('Odigos\\DS', \DIRECTORY_SEPARATOR);
 }
-if (!defined('CAKE_DATE_RFC7231')) {
-    define('CAKE_DATE_RFC7231', 'D, d M Y H:i:s \G\M\T');
+if (!defined('Odigos\\CAKE_DATE_RFC7231')) {
+    define('Odigos\\CAKE_DATE_RFC7231', 'D, d M Y H:i:s \G\M\T');
 }
 if (!function_exists('Odigos\Cake\Core\pathCombine')) {
     /**

@@ -69,7 +69,7 @@ abstract class ErrorHandler extends Component
     private $_workingDirectory;
     public function init()
     {
-        $this->silentExitOnException = $this->silentExitOnException !== null ? $this->silentExitOnException : YII_ENV_TEST;
+        $this->silentExitOnException = $this->silentExitOnException !== null ? $this->silentExitOnException : \Odigos\YII_ENV_TEST;
         parent::init();
     }
     /**
@@ -166,7 +166,7 @@ abstract class ErrorHandler extends Component
         $msg .= (string) $exception;
         $msg .= "\nPrevious exception:\n";
         $msg .= (string) $previousException;
-        if (YII_DEBUG) {
+        if (\Odigos\YII_DEBUG) {
             if (\PHP_SAPI === 'cli') {
                 echo $msg . "\n";
             } else {
@@ -362,7 +362,7 @@ abstract class ErrorHandler extends Component
         if ($exception instanceof UserException) {
             return "{$exception->getName()}: {$exception->getMessage()}";
         }
-        if (YII_DEBUG) {
+        if (\Odigos\YII_DEBUG) {
             return static::convertExceptionToVerboseString($exception);
         }
         return 'An internal server error occurred.';

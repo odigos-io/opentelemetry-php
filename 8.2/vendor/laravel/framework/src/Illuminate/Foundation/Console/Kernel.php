@@ -14,6 +14,7 @@ use Odigos\Illuminate\Contracts\Console\Kernel as KernelContract;
 use Odigos\Illuminate\Contracts\Debug\ExceptionHandler;
 use Odigos\Illuminate\Contracts\Events\Dispatcher;
 use Odigos\Illuminate\Contracts\Foundation\Application;
+use Odigos\Illuminate\Foundation\CloudBootstrapper;
 use Odigos\Illuminate\Foundation\Events\Terminating;
 use Odigos\Illuminate\Support\Arr;
 use Odigos\Illuminate\Support\Carbon;
@@ -26,6 +27,7 @@ use SplFileInfo;
 use Odigos\Symfony\Component\Console\ConsoleEvents;
 use Odigos\Symfony\Component\Console\Event\ConsoleCommandEvent;
 use Odigos\Symfony\Component\Console\Event\ConsoleTerminateEvent;
+use Odigos\Symfony\Component\Console\Output\StreamOutput;
 use Odigos\Symfony\Component\EventDispatcher\EventDispatcher;
 use Odigos\Symfony\Component\Finder\Finder;
 use Throwable;
@@ -113,8 +115,8 @@ class Kernel implements KernelContract
      */
     public function __construct(Application $app, Dispatcher $events)
     {
-        if (!defined('ARTISAN_BINARY')) {
-            define('ARTISAN_BINARY', 'artisan');
+        if (!defined('Odigos\\ARTISAN_BINARY')) {
+            define('Odigos\\ARTISAN_BINARY', 'artisan');
         }
         $this->app = $app;
         $this->events = $events;
@@ -159,12 +161,26 @@ class Kernel implements KernelContract
                 $this->bootstrapWithoutBootingProviders();
             }
             $this->bootstrap();
+            $output = $this->cloudLogOutput() ?? $output;
             return $this->getArtisan()->run($input, $output);
         } catch (Throwable $e) {
             $this->reportException($e);
             $this->renderException($output, $e);
             return 1;
         }
+    }
+    /**
+     * Get an output that writes to the Laravel Cloud log socket, if the command should log its output there.
+     *
+     * @return \Symfony\Component\Console\Output\StreamOutput|null
+     */
+    protected function cloudLogOutput()
+    {
+        if (!laravel_cloud() || !($_SERVER['__LARAVEL_CLOUD_LOG_OUTPUT'] ?? getenv('__LARAVEL_CLOUD_LOG_OUTPUT'))) {
+            return null;
+        }
+        $socket = @stream_socket_client(CloudBootstrapper::socket(), timeout: 2);
+        return $socket ? new StreamOutput($socket) : null;
     }
     /**
      * Terminate the application.
@@ -366,6 +382,17 @@ class Kernel implements KernelContract
     public function queue($command, array $parameters = [])
     {
         return QueuedCommand::dispatch(func_get_args());
+    }
+    /**
+     * Get the registered command instance with the given name, if any.
+     *
+     * @param  string  $name
+     * @return \Symfony\Component\Console\Command\Command|null
+     */
+    public function findCommand($name)
+    {
+        $artisan = $this->getArtisan();
+        return $artisan->has($name) ? $artisan->get($name) : null;
     }
     /**
      * Get all of the commands registered with the console.

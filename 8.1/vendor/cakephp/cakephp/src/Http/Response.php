@@ -443,7 +443,7 @@ class Response implements ResponseInterface, Stringable
      */
     public function withDisabledCache(): static
     {
-        return $this->withHeader('Expires', 'Mon, 26 Jul 1997 05:00:00 GMT')->withHeader('Last-Modified', gmdate(CAKE_DATE_RFC7231))->withHeader('Cache-Control', 'no-store, no-cache, must-revalidate, post-check=0, pre-check=0');
+        return $this->withHeader('Expires', 'Mon, 26 Jul 1997 05:00:00 GMT')->withHeader('Last-Modified', gmdate(\Odigos\CAKE_DATE_RFC7231))->withHeader('Cache-Control', 'no-store, no-cache, must-revalidate, post-check=0, pre-check=0');
     }
     /**
      * Create a new instance with the headers to enable client caching.
@@ -460,7 +460,7 @@ class Response implements ResponseInterface, Stringable
                 throw new InvalidArgumentException('Invalid time parameter. Ensure your time value can be parsed by strtotime');
             }
         }
-        return $this->withHeader('Date', gmdate(CAKE_DATE_RFC7231, time()))->withModified($since)->withExpires($time)->withSharable(\true)->withMaxAge($time - time());
+        return $this->withHeader('Date', gmdate(\Odigos\CAKE_DATE_RFC7231, time()))->withModified($since)->withExpires($time)->withSharable(\true)->withMaxAge($time - time());
     }
     /**
      * Create a new instace with the public/private Cache-Control directive set.
@@ -571,7 +571,7 @@ class Response implements ResponseInterface, Stringable
     public function withExpires(DateTimeInterface|string|int|null $time): static
     {
         $date = $this->_getUTCDate($time);
-        return $this->withHeader('Expires', $date->format(CAKE_DATE_RFC7231));
+        return $this->withHeader('Expires', $date->format(\Odigos\CAKE_DATE_RFC7231));
     }
     /**
      * Create a new instance with the Last-Modified header set.
@@ -592,7 +592,7 @@ class Response implements ResponseInterface, Stringable
     public function withModified(DateTimeInterface|string|int $time): static
     {
         $date = $this->_getUTCDate($time);
-        return $this->withHeader('Last-Modified', $date->format(CAKE_DATE_RFC7231));
+        return $this->withHeader('Last-Modified', $date->format(\Odigos\CAKE_DATE_RFC7231));
     }
     /**
      * Create a new instance as 'not modified'

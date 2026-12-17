@@ -38,7 +38,7 @@ final class Uuid
     public const TIME_OFFSET_INT = 0x1b21dd213814000;
     public const TIME_OFFSET_BIN = "\x01\xb2\x1d\xd2\x13\x81@\x00";
     public const TIME_OFFSET_COM = "\xfeM\xe2-\xec~\xc0\x00";
-    public static function uuid_create($uuid_type = \UUID_TYPE_DEFAULT)
+    public static function uuid_create($uuid_type = \Odigos\UUID_TYPE_DEFAULT)
     {
         if (!is_numeric($uuid_type) && null !== $uuid_type) {
             trigger_error(\sprintf('uuid_create() expects parameter 1 to be int, %s given', \gettype($uuid_type)), \E_USER_WARNING);

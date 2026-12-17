@@ -3,6 +3,7 @@
 use Isolated\Symfony\Component\Finder\Finder;
 
 $hookTargetPatcher = require __DIR__ . '/scoper-hook-patcher.php';
+$globalConstantsPatcher = require __DIR__ . '/scoper-global-constants-patcher.php';
 
 return [
     'prefix' => 'Odigos',
@@ -59,6 +60,9 @@ return [
     'patchers' => [
         // Convert hook(::class) + relax typehints/instanceof for scoped hook-target libraries.
         $hookTargetPatcher,
+
+        // Move constants that bundled packages define() (polyfill INTL_IDNA_*, MB_CASE_*, UUID_*, HTMLPURIFIER_PREFIX, …) under Odigos\ so the agent defines no global constants that application libraries feature-detect.
+        $globalConstantsPatcher,
 
         // PSR-15 names spans (and code.function.name) `sprintf('%s::%s', $class, $function)`. For an anonymous class, PHP's
         // class name is `<parent>@anonymous` + NUL + `<file>:<line>$<hex>`, and the hex counter changes every time the

@@ -2,6 +2,6 @@
 
 namespace Odigos;
 
-if (!\defined('HTMLPURIFIER_PREFIX')) {
-    \define('HTMLPURIFIER_PREFIX', \dirname(__FILE__));
+if (!\defined('Odigos\\HTMLPURIFIER_PREFIX')) {
+    \define('Odigos\\HTMLPURIFIER_PREFIX', \dirname(__FILE__));
 }

@@ -5,6 +5,7 @@ namespace Odigos\Illuminate\Foundation\Testing\Concerns;
 use Odigos\Carbon\CarbonImmutable;
 use Odigos\Illuminate\Console\Application as Artisan;
 use Odigos\Illuminate\Cookie\Middleware\EncryptCookies;
+use Odigos\Illuminate\Database\DatabaseManager;
 use Odigos\Illuminate\Database\Eloquent\Factories\Factory;
 use Odigos\Illuminate\Database\Eloquent\Model;
 use Odigos\Illuminate\Database\Migrations\Migrator;
@@ -41,6 +42,7 @@ use Odigos\Illuminate\Validation\Validator;
 use Odigos\Illuminate\View\Component;
 use Odigos\Mockery;
 use Odigos\Mockery\Exception\InvalidCountException;
+use Odigos\Mockery\LegacyMockInterface;
 use Odigos\PHPUnit\Metadata\Annotation\Parser\Registry as PHPUnitRegistry;
 use Throwable;
 trait InteractsWithTestCaseLifecycle
@@ -108,6 +110,7 @@ trait InteractsWithTestCaseLifecycle
         if ($this->app) {
             $this->callBeforeApplicationDestroyedCallbacks();
             ParallelTesting::callTearDownTestCaseCallbacks($this);
+            $this->disconnectDatabaseConnections();
             $this->app->flush();
             $this->app = null;
         }
@@ -173,6 +176,22 @@ trait InteractsWithTestCaseLifecycle
         WorkCommand::flushState();
         if ($this->callbackException) {
             throw $this->callbackException;
+        }
+    }
+    /**
+     * Disconnect every resolved database connection of the application.
+     */
+    protected function disconnectDatabaseConnections(): void
+    {
+        if (!$this->app->resolved('db')) {
+            return;
+        }
+        $database = $this->app->make('db');
+        if (!$database instanceof DatabaseManager || $database instanceof LegacyMockInterface) {
+            return;
+        }
+        foreach ($database->getConnections() as $connection) {
+            $connection->disconnect();
         }
     }
     /**

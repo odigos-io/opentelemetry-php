@@ -10,6 +10,7 @@ use Odigos\Illuminate\Support\Traits\ForwardsCalls;
 use Odigos\Illuminate\Support\Traits\Macroable;
 use Odigos\Illuminate\Support\Uri;
 use Odigos\Illuminate\Support\ViewErrorBag;
+use InvalidArgumentException;
 use Odigos\Symfony\Component\HttpFoundation\File\UploadedFile as SymfonyUploadedFile;
 use Odigos\Symfony\Component\HttpFoundation\RedirectResponse as BaseRedirectResponse;
 class RedirectResponse extends BaseRedirectResponse
@@ -158,12 +159,19 @@ class RedirectResponse extends BaseRedirectResponse
      */
     public function enforceSameOrigin(string $fallback, bool $validateScheme = \true, bool $validatePort = \true): static
     {
-        $target = Uri::of($this->targetUrl);
+        if (preg_match('/[\\\\\\x00-\x20\x7F]/', $this->targetUrl)) {
+            return $this->setTargetUrl($fallback);
+        }
+        try {
+            $target = Uri::of($this->targetUrl);
+        } catch (InvalidArgumentException) {
+            return $this->setTargetUrl($fallback);
+        }
         $current = Uri::of($this->request->getSchemeAndHttpHost());
         if ($target->host() !== $current->host() || $validateScheme && $target->scheme() !== $current->scheme() || $validatePort && $target->port() !== $current->port()) {
-            $this->setTargetUrl($fallback);
+            return $this->setTargetUrl($fallback);
         }
-        return $this;
+        return $this->setTargetUrl((string) $target->withUser(null)->withHost($current->host()));
     }
     /**
      * Get the original response content.

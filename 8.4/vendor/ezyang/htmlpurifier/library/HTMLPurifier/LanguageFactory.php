@@ -69,7 +69,7 @@ class HTMLPurifier_LanguageFactory
     public function setup()
     {
         $this->validator = new HTMLPurifier_AttrDef_Lang();
-        $this->dir = \HTMLPURIFIER_PREFIX . '/HTMLPurifier';
+        $this->dir = \Odigos\HTMLPURIFIER_PREFIX . '/HTMLPurifier';
     }
     /**
      * Creates a language object, handles class fallbacks

@@ -142,7 +142,7 @@ class Session extends Component implements \IteratorAggregate, \ArrayAccess, \Co
         if ($this->getUseCookies() !== \false) {
             $this->setCookieParamsInternal();
         }
-        YII_DEBUG ? session_start() : @session_start();
+        \Odigos\YII_DEBUG ? session_start() : @session_start();
         if ($this->getUseStrictMode() && $this->_forceRegenerateId) {
             $this->regenerateID();
             $this->_forceRegenerateId = null;
@@ -176,7 +176,7 @@ class Session extends Component implements \IteratorAggregate, \ArrayAccess, \Co
             if (!$this->handler instanceof \SessionHandlerInterface) {
                 throw new InvalidConfigException('"' . get_class($this) . '::handler" must implement the SessionHandlerInterface.');
             }
-            YII_DEBUG ? session_set_save_handler($this->handler, \false) : @session_set_save_handler($this->handler, \false);
+            \Odigos\YII_DEBUG ? session_set_save_handler($this->handler, \false) : @session_set_save_handler($this->handler, \false);
         } elseif ($sessionModuleName !== static::$_originalSessionModule && static::$_originalSessionModule !== null && static::$_originalSessionModule !== 'user') {
             session_module_name(static::$_originalSessionModule);
         }
@@ -187,7 +187,7 @@ class Session extends Component implements \IteratorAggregate, \ArrayAccess, \Co
     public function close()
     {
         if ($this->getIsActive()) {
-            YII_DEBUG ? session_write_close() : @session_write_close();
+            \Odigos\YII_DEBUG ? session_write_close() : @session_write_close();
         }
         $this->_forceRegenerateId = null;
     }
@@ -286,7 +286,7 @@ class Session extends Component implements \IteratorAggregate, \ArrayAccess, \Co
         if ($this->getIsActive()) {
             // add @ to inhibit possible warning due to race condition
             // https://github.com/yiisoft/yii2/pull/1812
-            if (YII_DEBUG && !headers_sent()) {
+            if (\Odigos\YII_DEBUG && !headers_sent()) {
                 session_regenerate_id($deleteOldSession);
             } else {
                 @session_regenerate_id($deleteOldSession);
@@ -948,7 +948,7 @@ class Session extends Component implements \IteratorAggregate, \ArrayAccess, \Co
     protected function unfreeze()
     {
         if (null !== $this->_frozenSessionData) {
-            YII_DEBUG ? session_start() : @session_start();
+            \Odigos\YII_DEBUG ? session_start() : @session_start();
             if ($this->getIsActive()) {
                 Yii::info('Session unfrozen', __METHOD__);
             } else {

@@ -17,12 +17,12 @@ if (\PHP_VERSION_ID >= 80400) {
 if (\extension_loaded('curl')) {
     // CURL_VERSION_HTTP3 is defined by PHP 8.2+ when libcurl >= 7.66.0
     if (\defined('CURL_VERSION_HTTP3') || \PHP_VERSION_ID < 80200 && \curl_version()['version_number'] >= 0x74200) {
-        if (!\defined('CURL_HTTP_VERSION_3')) {
-            \define('CURL_HTTP_VERSION_3', 30);
+        if (!\defined('Odigos\\CURL_HTTP_VERSION_3')) {
+            \define('Odigos\\CURL_HTTP_VERSION_3', 30);
         }
         // CURL_HTTP_VERSION_3ONLY requires libcurl >= 7.88.0 and is not gated by any PHP-defined constant before 8.4
-        if (!\defined('CURL_HTTP_VERSION_3ONLY') && \curl_version()['version_number'] >= 0x75800) {
-            \define('CURL_HTTP_VERSION_3ONLY', 31);
+        if (!\defined('Odigos\\CURL_HTTP_VERSION_3ONLY') && \curl_version()['version_number'] >= 0x75800) {
+            \define('Odigos\\CURL_HTTP_VERSION_3ONLY', 31);
         }
     }
 }

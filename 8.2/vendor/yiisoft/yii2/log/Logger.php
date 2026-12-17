@@ -156,7 +156,7 @@ class Logger extends Component
             array_pop($ts);
             // remove the last trace since it would be the entry script, not very useful
             foreach ($ts as $trace) {
-                if (isset($trace['file'], $trace['line']) && strpos($trace['file'], YII2_PATH) !== 0) {
+                if (isset($trace['file'], $trace['line']) && strpos($trace['file'], \Odigos\YII2_PATH) !== 0) {
                     unset($trace['object'], $trace['args']);
                     $traces[] = $trace;
                     if (++$count >= $this->traceLevel) {
@@ -224,7 +224,7 @@ class Logger extends Component
      */
     public function getElapsedTime()
     {
-        return microtime(\true) - YII_BEGIN_TIME;
+        return microtime(\true) - \Odigos\YII_BEGIN_TIME;
     }
     /**
      * Returns the profiling results.

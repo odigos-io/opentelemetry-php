@@ -279,12 +279,12 @@ if (!\function_exists('mb_rtrim') && !\function_exists('Odigos\mb_rtrim')) {
 if (\extension_loaded('mbstring')) {
     return;
 }
-if (!\defined('MB_CASE_UPPER')) {
-    \define('MB_CASE_UPPER', 0);
+if (!\defined('Odigos\\MB_CASE_UPPER')) {
+    \define('Odigos\\MB_CASE_UPPER', 0);
 }
-if (!\defined('MB_CASE_LOWER')) {
-    \define('MB_CASE_LOWER', 1);
+if (!\defined('Odigos\\MB_CASE_LOWER')) {
+    \define('Odigos\\MB_CASE_LOWER', 1);
 }
-if (!\defined('MB_CASE_TITLE')) {
-    \define('MB_CASE_TITLE', 2);
+if (!\defined('Odigos\\MB_CASE_TITLE')) {
+    \define('Odigos\\MB_CASE_TITLE', 2);
 }

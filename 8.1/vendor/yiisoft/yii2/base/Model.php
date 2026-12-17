@@ -721,7 +721,7 @@ class Model extends Component implements StaticInstanceInterface, IteratorAggreg
      */
     public function onUnsafeAttribute($name, $value)
     {
-        if (YII_DEBUG) {
+        if (\Odigos\YII_DEBUG) {
             Yii::debug("Failed to set unsafe attribute '{$name}' in '" . get_class($this) . "'.", __METHOD__);
         }
     }

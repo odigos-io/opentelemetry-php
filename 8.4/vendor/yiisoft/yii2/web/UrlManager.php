@@ -303,7 +303,7 @@ class UrlManager extends Component
             /** @var UrlRule $rule */
             foreach ($this->rules as $rule) {
                 $result = $rule->parseRequest($this, $request);
-                if (YII_DEBUG) {
+                if (\Odigos\YII_DEBUG) {
                     Yii::debug(['rule' => method_exists($rule, '__toString') ? $rule->__toString() : get_class($rule), 'match' => $result !== \false, 'parent' => null], __METHOD__);
                 }
                 if ($result !== \false) {
