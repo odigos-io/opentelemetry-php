@@ -243,7 +243,14 @@ jobs:
       - name: Setup CakePHP Application
         if: matrix.framework == 'cakephp'
         run: |
-          composer create-project --prefer-dist cakephp/app:"${{ matrix.framework-version }}" app
+          # On PHP 8.1 only laminas-diactoros < 3.9.1 resolves, and Packagist
+          # advisory PKSA-yzqp-9p72-qzk2 flags all of those, so Composer 2.9+
+          # refuses them. The sample app is throwaway; allow them on 8.1 only.
+          SECURITY_FLAG=""
+          if [ "${{ matrix.php-version }}" = "8.1" ]; then
+            SECURITY_FLAG="--no-security-blocking"
+          fi
+          composer create-project --prefer-dist $SECURITY_FLAG cakephp/app:"${{ matrix.framework-version }}" app
 
       - name: Setup Yii Application
         if: matrix.framework == 'yii'
